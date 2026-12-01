@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T02:05:46.537Z",
+  "updatedAt": "2026-12-01T09:29:47.086Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
     "attemptedCategories": 32,
     "successfulCategories": 32,
-    "categoriesWithSubcategories": 29,
-    "categoriesWithoutSubcategories": 3,
+    "categoriesWithSubcategories": 30,
+    "categoriesWithoutSubcategories": 2,
     "failedCategories": 0,
     "discoveredCategories": 32,
-    "discoveredSubcategories": 397,
+    "discoveredSubcategories": 417,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -147,15 +147,6 @@
   "subcategories": [
     {
       "category": "Fresh Vegetables",
-      "name": "Top deals",
-      "id": "6b0a56d31b24cf0001a327c0",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Vegetables",
       "name": "Fresh Vegetables",
       "id": "6822eeeded32000001e25aa2",
       "taxonomyType": "Speciality taxonomy 1",
@@ -239,15 +230,6 @@
       "category": "Fresh Vegetables",
       "name": "Fresh Fruits",
       "id": "6822eeeded32000001e25aad",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Top deals",
-      "id": "6b0a56d31b24cf0001a327c1",
       "taxonomyType": "Speciality taxonomy 1",
       "campaigns": [
         "fresh"
@@ -1004,6 +986,15 @@
       "category": "Cereals and Breakfast",
       "name": "Flakes",
       "id": "69492faa195bc000019a3b0d",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Cereals and Breakfast",
+      "name": "Dry Fruits and Nuts",
+      "id": "6b0e5e9abab41100011f4bf2",
       "taxonomyType": "taxonomy 5",
       "campaigns": [
         "grocery"
@@ -3814,19 +3805,199 @@
         "lifestyle",
         "clearance"
       ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Liquid Detergents",
+      "id": "6903b179fe6d7500013a0d33",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Repellent",
+      "id": "6903b179fe6d7500013a0d42",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Mosquito Refills",
+      "id": "6903b179fe6d7500013a0d3e",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Detergent Powders",
+      "id": "6903b179fe6d7500013a0d32",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Racquets",
+      "id": "6903b179fe6d7500013a0d3f",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Laundry Additives",
+      "id": "6903b179fe6d7500013a0d3d",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Cockroach & Crawling insect killer",
+      "id": "6903b179fe6d7500013a0d3b",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Tissues & Disposables",
+      "id": "6a3a643a60f2a90001f51437",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Garbage Bags",
+      "id": "6adb3d3ceebc06000158ca19",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Dishwash Gel",
+      "id": "6903b179fe6d7500013a0d3c",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Toilet Cleaners",
+      "id": "6903b179fe6d7500013a0d38",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Mosquito Repellent",
+      "id": "6903b179fe6d7500013a0d43",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Surface Disinfectants",
+      "id": "6903b179fe6d7500013a0d41",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Top Deals",
+      "id": "69706f26a176a40001054615",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Rat Repellent",
+      "id": "6903b179fe6d7500013a0d40",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Brooms & Mops",
+      "id": "6903b179fe6d7500013a0d34",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Dustbins & Pans",
+      "id": "6903b179fe6d7500013a0d36",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Wipes & Scrubs",
+      "id": "6903b179fe6d7500013a0d3a",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Kitchen Cleaning",
+      "id": "6903b179fe6d7500013a0d37",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Bathroom Cleaning",
+      "id": "6903b179fe6d7500013a0d39",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "name": "Floor Cleaners",
+      "id": "6903b179fe6d7500013a0d35",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "household"
+      ]
     }
   ],
   "campaigns": {
     "fresh": [
-      {
-        "category": "Fresh Vegetables",
-        "name": "Top deals",
-        "id": "6b0a56d31b24cf0001a327c0",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
       {
         "category": "Fresh Vegetables",
         "name": "Fresh Vegetables",
@@ -3912,15 +4083,6 @@
         "category": "Fresh Vegetables",
         "name": "Fresh Fruits",
         "id": "6822eeeded32000001e25aad",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Top deals",
-        "id": "6b0a56d31b24cf0001a327c1",
         "taxonomyType": "Speciality taxonomy 1",
         "campaigns": [
           "fresh"
@@ -4679,6 +4841,15 @@
         "category": "Cereals and Breakfast",
         "name": "Flakes",
         "id": "69492faa195bc000019a3b0d",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Cereals and Breakfast",
+        "name": "Dry Fruits and Nuts",
+        "id": "6b0e5e9abab41100011f4bf2",
         "taxonomyType": "taxonomy 5",
         "campaigns": [
           "grocery"
@@ -8473,17 +8644,206 @@
           "lifestyle",
           "household"
         ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Liquid Detergents",
+        "id": "6903b179fe6d7500013a0d33",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Repellent",
+        "id": "6903b179fe6d7500013a0d42",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Mosquito Refills",
+        "id": "6903b179fe6d7500013a0d3e",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Detergent Powders",
+        "id": "6903b179fe6d7500013a0d32",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Racquets",
+        "id": "6903b179fe6d7500013a0d3f",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Laundry Additives",
+        "id": "6903b179fe6d7500013a0d3d",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Cockroach & Crawling insect killer",
+        "id": "6903b179fe6d7500013a0d3b",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Tissues & Disposables",
+        "id": "6a3a643a60f2a90001f51437",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Garbage Bags",
+        "id": "6adb3d3ceebc06000158ca19",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Dishwash Gel",
+        "id": "6903b179fe6d7500013a0d3c",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Toilet Cleaners",
+        "id": "6903b179fe6d7500013a0d38",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Mosquito Repellent",
+        "id": "6903b179fe6d7500013a0d43",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Surface Disinfectants",
+        "id": "6903b179fe6d7500013a0d41",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Top Deals",
+        "id": "69706f26a176a40001054615",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Rat Repellent",
+        "id": "6903b179fe6d7500013a0d40",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Brooms & Mops",
+        "id": "6903b179fe6d7500013a0d34",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Dustbins & Pans",
+        "id": "6903b179fe6d7500013a0d36",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Wipes & Scrubs",
+        "id": "6903b179fe6d7500013a0d3a",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Kitchen Cleaning",
+        "id": "6903b179fe6d7500013a0d37",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Bathroom Cleaning",
+        "id": "6903b179fe6d7500013a0d39",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
+      },
+      {
+        "category": "Cleaners and Repellents",
+        "name": "Floor Cleaners",
+        "id": "6903b179fe6d7500013a0d35",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "household"
+        ]
       }
     ]
   },
   "categoriesWithSubcategories": [
     {
       "category": "Fresh Vegetables",
-      "count": 11
+      "count": 10
     },
     {
       "category": "Fresh Fruits",
-      "count": 12
+      "count": 11
     },
     {
       "category": "Dairy, Bread and Eggs",
@@ -8507,7 +8867,7 @@
     },
     {
       "category": "Cereals and Breakfast",
-      "count": 16
+      "count": 17
     },
     {
       "category": "Ice Creams and Frozen Desserts",
@@ -8592,32 +8952,17 @@
     {
       "category": "Fashion",
       "count": 19
+    },
+    {
+      "category": "Cleaners and Repellents",
+      "count": 21
     }
   ],
   "categoriesWithoutSubcategories": [
-    "Cleaners and Repellents",
     "Makeup",
     "Sexual Wellness"
   ],
   "emptyCategoryDiagnostics": [
-    {
-      "category": "Cleaners and Repellents",
-      "taxonomyType": "IM Meatsy",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
     {
       "category": "Makeup",
       "taxonomyType": "taxonomy 14",
