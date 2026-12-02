@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T09:29:47.086Z",
+  "updatedAt": "2026-12-02T16:19:11.910Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
     "attemptedCategories": 32,
     "successfulCategories": 32,
-    "categoriesWithSubcategories": 30,
-    "categoriesWithoutSubcategories": 2,
+    "categoriesWithSubcategories": 19,
+    "categoriesWithoutSubcategories": 13,
     "failedCategories": 0,
     "discoveredCategories": 32,
-    "discoveredSubcategories": 417,
+    "discoveredSubcategories": 260,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -1205,1518 +1205,6 @@
       "taxonomyType": "taxonomy 10",
       "campaigns": [
         "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Milk Chocolates",
-      "id": "693d17b2c0e8870001d2d8fd",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Dark Chocolates",
-      "id": "693d17b2c0e8870001d2d8f8",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Premium",
-      "id": "693d1c2031a0de00019cd18b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Gift Boxes",
-      "id": "693d17b2c0e8870001d2d8f9",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Top Deals",
-      "id": "6a5638416009fa0001dce712",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Shared Packs",
-      "id": "693d448b31a0de00019cd18c",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Wafers",
-      "id": "693d82725485ff0001d3ec20",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Kunafa Chocolate",
-      "id": "69c2674fb2f6170001b1dd3e",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Gourmet collection",
-      "id": "693d17b2c0e8870001d2d8fa",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Candies & More",
-      "id": "693d17b2c0e8870001d2d8f7",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chocolates",
-      "name": "Gums & Mint",
-      "id": "693d17b2c0e8870001d2d8fb",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Kaju Katli & Barfi",
-      "id": "693f772b01a77200013e2a09",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Pedhas",
-      "id": "693f772b01a77200013e2a12",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Cakes and Pies",
-      "id": "693f772b01a77200013e2a0e",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Ladoos",
-      "id": "693f772b01a77200013e2a11",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Cream Biscuits",
-      "id": "69eb43c5a51c5400018ac258",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Gulab Jamun",
-      "id": "693f772b01a77200013e2a0c",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Chocofills",
-      "id": "69eb43c5a51c5400018ac259",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Mysore Pak",
-      "id": "693f772b01a77200013e2a10",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Dry Fruit Sweets",
-      "id": "693f772b01a77200013e2a0a",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Rasgulla",
-      "id": "693f772b01a77200013e2a0b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Chikki",
-      "id": "693fab2c01a77200013e2a13",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Rasmalai",
-      "id": "693fab2c01a77200013e2a14",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Dessert Mixes",
-      "id": "693f772b01a77200013e2a0d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Top Deals",
-      "id": "6a5638416009fa0001dce713",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Sweet Corner",
-      "name": "Gulkand & Paan",
-      "id": "693fab2c01a77200013e2a15",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Cakes & Pies",
-      "id": "693c23bd4df316000117b882",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Cream Biscuits",
-      "id": "693c23bd4df316000117b885",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Cookies",
-      "id": "693c23bd4df316000117b884",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Marie & Digestive",
-      "id": "693c23bd4df316000117b88b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Regular & Glucose",
-      "id": "6ab22eea5aa7b80001720e62",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Gift Boxes",
-      "id": "693c23bd4df316000117b888",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Salted & Plain",
-      "id": "693c23bd4df316000117b890",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Wafers, rusk & crackers",
-      "id": "6ab22eea5aa7b80001720e64",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Regional Favourites",
-      "id": "693c23bd4df316000117b88e",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Healthy Snacking",
-      "id": "693c23bd4df316000117b88a",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Baking ingredients",
-      "id": "6ab22eea5aa7b80001720e63",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Gourmet collection",
-      "id": "693c23bd4df316000117b889",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Pancake Mixes",
-      "id": "693c23bd4df316000117b88d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Chips and Crisps",
-      "id": "6903b0c295d8230001064c99",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Bhujia and Namkeens",
-      "id": "6903b0c295d8230001064c9d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Puffs and Crunchies",
-      "id": "6903b0c295d8230001064c9b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Indian Snacks",
-      "id": "6903b0c295d8230001064c9e",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Makhana & Dry Fruits",
-      "id": "6903b0c295d8230001064c9f",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Nachos",
-      "id": "6903b0c295d8230001064c9a",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Popcorn",
-      "id": "6903b0c295d8230001064ca1",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Healthy Snacking",
-      "id": "6903b0c295d8230001064ca3",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Gift Hampers",
-      "id": "6903b0c295d8230001064ca2",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Party Packs",
-      "id": "6903b0c295d8230001064ca6",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Sweet Treats",
-      "id": "6903b0c295d8230001064ca7",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Chips and Namkeens",
-      "name": "Fasting Snacks",
-      "id": "699428c05011b80001ede81d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "name": "Instant Noodles",
-      "id": "693f772b01a77200013e29fc",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "name": "Korean Noodles",
-      "id": "693f772b01a77200013e29fe",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "name": "Cup Noodles",
-      "id": "693f772b01a77200013e29fd",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "name": "Instant Pasta",
-      "id": "693f772b01a77200013e2a02",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "name": "Vermicelli",
-      "id": "693f772b01a77200013e2a03",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "name": "Cooking Pasta",
-      "id": "693f772b01a77200013e2a01",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "name": "Hakka Noodles",
-      "id": "693f772b01a77200013e29ff",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "name": "Ready to eat",
-      "id": "693f772b01a77200013e2a05",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "name": "Soups",
-      "id": "693f772b01a77200013e2a04",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Veg Frozen Snacks",
-      "id": "693d82725485ff0001d3ec2e",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Non Veg Frozen Snacks",
-      "id": "693d82725485ff0001d3ec29",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Cold Cuts",
-      "id": "693d82725485ff0001d3ec23",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Frozen Vegetables",
-      "id": "693d82725485ff0001d3ec24",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Momos & Baos",
-      "id": "693d82725485ff0001d3ec27",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Kebabs",
-      "id": "693d82725485ff0001d3ec26",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Roti, Paranthas & Sheets",
-      "id": "693d82725485ff0001d3ec2c",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Seafood",
-      "id": "693d82725485ff0001d3ec2d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Raw Frozen",
-      "id": "693d82725485ff0001d3ec2a",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Frozen Food",
-      "name": "Regional Favourites",
-      "id": "693d82725485ff0001d3ec2b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Cashews",
-      "id": "69492e33cfaac00001f0780f",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Almonds",
-      "id": "6949160474f4c20001b6be00",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Great Saving packs",
-      "id": "6afd52c504e0a4000149bb3d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Top Deals",
-      "id": "6a22540b25164200017a8659",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Mixed Dry Fruits",
-      "id": "6949160474f4c20001b6bdff",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Pista & Walnuts",
-      "id": "69492e33cfaac00001f07812",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Nuts and Seeds Mix",
-      "id": "69492e33cfaac00001f07815",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Dates",
-      "id": "69492e33cfaac00001f07810",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Dried Fruits and Berries",
-      "id": "69492e33cfaac00001f07814",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Makhana and Seeds",
-      "id": "69492e33cfaac00001f07813",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Dryfruits Gift Boxes",
-      "id": "6a8ff3fb479ae600017590a6",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Premium dry Fruits",
-      "id": "6970b51fb9ed3d00010081ee",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Premium Range",
-      "id": "6afd52c504e0a4000149bb3e",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Soft Drinks",
-      "id": "6903b0c295d8230001064c75",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Juices and Fruit Drinks",
-      "id": "6903b0c295d8230001064c76",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Caffeinated Beverages",
-      "id": "6903b0c295d8230001064c77",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Hydration Drinks",
-      "id": "6a6b063ad570db00013754da",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Mango Drinks",
-      "id": "6903b0c295d8230001064c7f",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Coconut Water",
-      "id": "6903b0c295d8230001064c80",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Water and Ice Cubes",
-      "id": "6903b0c295d8230001064c7d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Soda and Mixers",
-      "id": "6903b0c295d8230001064c78",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Ice Tea & Kombucha",
-      "id": "6903b0c295d8230001064c7c",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Diet Soft Drinks",
-      "id": "6903b0c295d8230001064c7e",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Non Alcoholic Beverages",
-      "id": "6903b0c295d8230001064c7b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Chilled",
-      "id": "692eadd0910d9f000100c2c0",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Party Packs",
-      "id": "69a17c7d5011b80001ede83c",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Hydration",
-      "id": "6903b0c295d8230001064c82",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Fresh Juices",
-      "id": "6903b0c295d8230001064c81",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Instant Drink Mixes",
-      "id": "6903b0c295d8230001064c83",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Regional Favourites",
-      "id": "6903b0c295d8230001064c79",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Cold Coffee",
-      "id": "6903b0c295d8230001064c85",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Milk Based Drinks",
-      "id": "6903b0c295d8230001064c84",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Tea",
-      "id": "6903b0c295d8230001064cfa",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Instant Coffee",
-      "id": "6903b0c295d8230001064cfb",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Filter & Ground Coffee",
-      "id": "6903b0c295d8230001064cfc",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Drink Mixes",
-      "id": "6903b0c295d8230001064d01",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Green & Herbal Tea",
-      "id": "6903b0c295d8230001064cfd",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Cold Coffee",
-      "id": "6903b0c295d8230001064d00",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Regional Favourites",
-      "id": "6903b0c295d8230001064cfe",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Syrups & Mixes",
-      "id": "69b17a805011b80001ede85d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Milkshake & Smoothie",
-      "id": "6903b0c295d8230001064d04",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Cookies and Rusks",
-      "id": "6903b0c295d8230001064d07",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Premixes",
-      "id": "6903b0c295d8230001064d06",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Adult Nutrition",
-      "id": "6903b0c295d8230001064d03",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Top Deals",
-      "id": "69662b2901da4f00010080db",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Imported",
-      "id": "696e372795eb7700017f9a2b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Chocolate Spreads",
-      "id": "6903b0c295d8230001064ced",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Tomato Ketchup",
-      "id": "6903b0c295d8230001064cf0",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Peanut Butters",
-      "id": "6903b0c295d8230001064cec",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Jams",
-      "id": "6903b0c295d8230001064cf7",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Mayo & Spreads",
-      "id": "6903b0c295d8230001064cef",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Dips & Dressing",
-      "id": "6903b0c295d8230001064cf6",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Cooking Sauces",
-      "id": "6903b0c295d8230001064cf4",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Asian Sauces",
-      "id": "6903b0c295d8230001064cf3",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Honey and Cider Vineger",
-      "id": "6903b0c295d8230001064cee",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Regional Favourites",
-      "id": "6903b0c295d8230001064cf1",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Immunity & Energy Boosters",
-      "id": "6a57570521b41f0001ef459c",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Masks & Sanitizers",
-      "id": "6a57570521b41f0001ef459d",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Protein & Sports Nutrition",
-      "id": "6a574e8421b41f0001ef459a",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Infections & First Aid",
-      "id": "6903b10bd2c61b000112badc",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Gummies",
-      "id": "6a57570521b41f0001ef459e",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Weight Management",
-      "id": "6a57570521b41f0001ef459b",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Superfoods",
-      "id": "6a57570521b41f0001ef459f",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Allergy, Cough & Cold",
-      "id": "6a5528b584303b00011edd83",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Moisturizing Creams",
-      "id": "6aabb3142c4bff0001cd84cd",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Soaps",
-      "id": "6903b10bd2c61b000112ba93",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Shower gel",
-      "id": "6903b10bd2c61b000112baa4",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Body Lotion & Oils",
-      "id": "6903b10bd2c61b000112ba9b",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Shampoo",
-      "id": "6903b10bd2c61b000112ba96",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Oral Care",
-      "id": "6aba135aa6fa090001aaa4dd",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Conditioner",
-      "id": "6903b10bd2c61b000112ba97",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Face Care",
-      "id": "6903b10bd2c61b000112ba95",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Sunscreen",
-      "id": "6aabb3142c4bff0001cd84cc",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Hand wash",
-      "id": "6aba135aa6fa090001aaa4de",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Fragrance & Talc",
-      "id": "6903b10bd2c61b000112ba9c",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Value Pack",
-      "id": "6aa954d1114a1800015f6063",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Mens Perfume",
-      "id": "6903b10bd2c61b000112ba9e",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Womens Perfume",
-      "id": "6903b10bd2c61b000112baa7",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Shaving brush and Kit",
-      "id": "6903b10bd2c61b000112baa2",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Shaving Foam and Cartridges",
-      "id": "6903b10bd2c61b000112baa3",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Bath Accessories",
-      "id": "6903b10bd2c61b000112ba98",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Bath & Beauty gifts",
-      "id": "6903b10bd2c61b000112ba9a",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Men Trimmers & Razors",
-      "id": "6903b10bd2c61b000112baa9",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Womens Deos",
-      "id": "6903b10bd2c61b000112baa6",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Mens Deos",
-      "id": "6903b10bd2c61b000112ba9d",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Women Trimmers & Razors",
-      "id": "6903b10bd2c61b000112baa8",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Multi groomers",
-      "id": "6903b10bd2c61b000112ba9f",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "After Shave",
-      "id": "6903b10bd2c61b000112ba99",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Women Hair Removal cream",
-      "id": "6903b10bd2c61b000112baa5",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Oils and Serums",
-      "id": "6903b10bd2c61b000112baad",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Shampoo",
-      "id": "6903b10bd2c61b000112baae",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Conditioners & Masks",
-      "id": "6903b10bd2c61b000112baaf",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Colour",
-      "id": "6903b10bd2c61b000112bab0",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Premium Brands",
-      "id": "6903b10bd2c61b000112bab1",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Styling Gels & Creams",
-      "id": "6903b10bd2c61b000112bab3",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Combs & Brushes",
-      "id": "6903b10bd2c61b000112bab4",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Dryers and Stylers",
-      "id": "6903b10bd2c61b000112bab5",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Supplements",
-      "id": "6903b10bd2c61b000112bab6",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
       ]
     },
     {
@@ -3994,6 +2482,105 @@
       "campaigns": [
         "household"
       ]
+    },
+    {
+      "category": "Makeup",
+      "name": "Lips",
+      "id": "6903b10bd2c61b000112bac2",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Makeup",
+      "name": "Eyes",
+      "id": "6903b10bd2c61b000112bac3",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Makeup",
+      "name": "Face",
+      "id": "6903b10bd2c61b000112bac5",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Makeup",
+      "name": "Nails",
+      "id": "6903b10bd2c61b000112bac7",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Makeup",
+      "name": "Tools & Brushes",
+      "id": "6903b10bd2c61b000112bac8",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Makeup",
+      "name": "Beauty Supplements",
+      "id": "6903b10bd2c61b000112bac9",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Sexual Wellness",
+      "name": "Condoms",
+      "id": "6903b10bd2c61b000112bad4",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Sexual Wellness",
+      "name": "Lubricants",
+      "id": "6903b10bd2c61b000112bad5",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Sexual Wellness",
+      "name": "Massagers",
+      "id": "6903b10bd2c61b000112bad6",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Sexual Wellness",
+      "name": "Enhancers",
+      "id": "6903b10bd2c61b000112bad7",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
+    },
+    {
+      "category": "Sexual Wellness",
+      "name": "Gift Kits",
+      "id": "6903b10bd2c61b000112bad8",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "clearance"
+      ]
     }
   ],
   "campaigns": {
@@ -5063,1525 +3650,9 @@
         "campaigns": [
           "treats"
         ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Milk Chocolates",
-        "id": "693d17b2c0e8870001d2d8fd",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Dark Chocolates",
-        "id": "693d17b2c0e8870001d2d8f8",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Premium",
-        "id": "693d1c2031a0de00019cd18b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Gift Boxes",
-        "id": "693d17b2c0e8870001d2d8f9",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Top Deals",
-        "id": "6a5638416009fa0001dce712",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Shared Packs",
-        "id": "693d448b31a0de00019cd18c",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Wafers",
-        "id": "693d82725485ff0001d3ec20",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Kunafa Chocolate",
-        "id": "69c2674fb2f6170001b1dd3e",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Gourmet collection",
-        "id": "693d17b2c0e8870001d2d8fa",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Candies & More",
-        "id": "693d17b2c0e8870001d2d8f7",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Chocolates",
-        "name": "Gums & Mint",
-        "id": "693d17b2c0e8870001d2d8fb",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Kaju Katli & Barfi",
-        "id": "693f772b01a77200013e2a09",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Pedhas",
-        "id": "693f772b01a77200013e2a12",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Cakes and Pies",
-        "id": "693f772b01a77200013e2a0e",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Ladoos",
-        "id": "693f772b01a77200013e2a11",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Cream Biscuits",
-        "id": "69eb43c5a51c5400018ac258",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Gulab Jamun",
-        "id": "693f772b01a77200013e2a0c",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Chocofills",
-        "id": "69eb43c5a51c5400018ac259",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Mysore Pak",
-        "id": "693f772b01a77200013e2a10",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Dry Fruit Sweets",
-        "id": "693f772b01a77200013e2a0a",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Rasgulla",
-        "id": "693f772b01a77200013e2a0b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Chikki",
-        "id": "693fab2c01a77200013e2a13",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Rasmalai",
-        "id": "693fab2c01a77200013e2a14",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Dessert Mixes",
-        "id": "693f772b01a77200013e2a0d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Top Deals",
-        "id": "6a5638416009fa0001dce713",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Sweet Corner",
-        "name": "Gulkand & Paan",
-        "id": "693fab2c01a77200013e2a15",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Cakes & Pies",
-        "id": "693c23bd4df316000117b882",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Cream Biscuits",
-        "id": "693c23bd4df316000117b885",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Cookies",
-        "id": "693c23bd4df316000117b884",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Marie & Digestive",
-        "id": "693c23bd4df316000117b88b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Regular & Glucose",
-        "id": "6ab22eea5aa7b80001720e62",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Gift Boxes",
-        "id": "693c23bd4df316000117b888",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Salted & Plain",
-        "id": "693c23bd4df316000117b890",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Wafers, rusk & crackers",
-        "id": "6ab22eea5aa7b80001720e64",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Regional Favourites",
-        "id": "693c23bd4df316000117b88e",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Healthy Snacking",
-        "id": "693c23bd4df316000117b88a",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Baking ingredients",
-        "id": "6ab22eea5aa7b80001720e63",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Gourmet collection",
-        "id": "693c23bd4df316000117b889",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Pancake Mixes",
-        "id": "693c23bd4df316000117b88d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      }
-    ],
-    "munchies": [
-      {
-        "category": "Chips and Namkeens",
-        "name": "Chips and Crisps",
-        "id": "6903b0c295d8230001064c99",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Bhujia and Namkeens",
-        "id": "6903b0c295d8230001064c9d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Puffs and Crunchies",
-        "id": "6903b0c295d8230001064c9b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Indian Snacks",
-        "id": "6903b0c295d8230001064c9e",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Makhana & Dry Fruits",
-        "id": "6903b0c295d8230001064c9f",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Nachos",
-        "id": "6903b0c295d8230001064c9a",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Popcorn",
-        "id": "6903b0c295d8230001064ca1",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Healthy Snacking",
-        "id": "6903b0c295d8230001064ca3",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Gift Hampers",
-        "id": "6903b0c295d8230001064ca2",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Party Packs",
-        "id": "6903b0c295d8230001064ca6",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Sweet Treats",
-        "id": "6903b0c295d8230001064ca7",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Chips and Namkeens",
-        "name": "Fasting Snacks",
-        "id": "699428c05011b80001ede81d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Noodles, Pasta, Vermicelli",
-        "name": "Instant Noodles",
-        "id": "693f772b01a77200013e29fc",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Noodles, Pasta, Vermicelli",
-        "name": "Korean Noodles",
-        "id": "693f772b01a77200013e29fe",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Noodles, Pasta, Vermicelli",
-        "name": "Cup Noodles",
-        "id": "693f772b01a77200013e29fd",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Noodles, Pasta, Vermicelli",
-        "name": "Instant Pasta",
-        "id": "693f772b01a77200013e2a02",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Noodles, Pasta, Vermicelli",
-        "name": "Vermicelli",
-        "id": "693f772b01a77200013e2a03",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Noodles, Pasta, Vermicelli",
-        "name": "Cooking Pasta",
-        "id": "693f772b01a77200013e2a01",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Noodles, Pasta, Vermicelli",
-        "name": "Hakka Noodles",
-        "id": "693f772b01a77200013e29ff",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Noodles, Pasta, Vermicelli",
-        "name": "Ready to eat",
-        "id": "693f772b01a77200013e2a05",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Noodles, Pasta, Vermicelli",
-        "name": "Soups",
-        "id": "693f772b01a77200013e2a04",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Veg Frozen Snacks",
-        "id": "693d82725485ff0001d3ec2e",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Non Veg Frozen Snacks",
-        "id": "693d82725485ff0001d3ec29",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Cold Cuts",
-        "id": "693d82725485ff0001d3ec23",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Frozen Vegetables",
-        "id": "693d82725485ff0001d3ec24",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Momos & Baos",
-        "id": "693d82725485ff0001d3ec27",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Kebabs",
-        "id": "693d82725485ff0001d3ec26",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Roti, Paranthas & Sheets",
-        "id": "693d82725485ff0001d3ec2c",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Seafood",
-        "id": "693d82725485ff0001d3ec2d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Raw Frozen",
-        "id": "693d82725485ff0001d3ec2a",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Frozen Food",
-        "name": "Regional Favourites",
-        "id": "693d82725485ff0001d3ec2b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Cashews",
-        "id": "69492e33cfaac00001f0780f",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Almonds",
-        "id": "6949160474f4c20001b6be00",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Great Saving packs",
-        "id": "6afd52c504e0a4000149bb3d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Top Deals",
-        "id": "6a22540b25164200017a8659",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Mixed Dry Fruits",
-        "id": "6949160474f4c20001b6bdff",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Pista & Walnuts",
-        "id": "69492e33cfaac00001f07812",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Nuts and Seeds Mix",
-        "id": "69492e33cfaac00001f07815",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Dates",
-        "id": "69492e33cfaac00001f07810",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Dried Fruits and Berries",
-        "id": "69492e33cfaac00001f07814",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Makhana and Seeds",
-        "id": "69492e33cfaac00001f07813",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Dryfruits Gift Boxes",
-        "id": "6a8ff3fb479ae600017590a6",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Premium dry Fruits",
-        "id": "6970b51fb9ed3d00010081ee",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Premium Range",
-        "id": "6afd52c504e0a4000149bb3e",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      }
-    ],
-    "beverages": [
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Soft Drinks",
-        "id": "6903b0c295d8230001064c75",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Juices and Fruit Drinks",
-        "id": "6903b0c295d8230001064c76",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Caffeinated Beverages",
-        "id": "6903b0c295d8230001064c77",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Hydration Drinks",
-        "id": "6a6b063ad570db00013754da",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Mango Drinks",
-        "id": "6903b0c295d8230001064c7f",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Coconut Water",
-        "id": "6903b0c295d8230001064c80",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Water and Ice Cubes",
-        "id": "6903b0c295d8230001064c7d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Soda and Mixers",
-        "id": "6903b0c295d8230001064c78",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Ice Tea & Kombucha",
-        "id": "6903b0c295d8230001064c7c",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Diet Soft Drinks",
-        "id": "6903b0c295d8230001064c7e",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Non Alcoholic Beverages",
-        "id": "6903b0c295d8230001064c7b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Chilled",
-        "id": "692eadd0910d9f000100c2c0",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Party Packs",
-        "id": "69a17c7d5011b80001ede83c",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Hydration",
-        "id": "6903b0c295d8230001064c82",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Fresh Juices",
-        "id": "6903b0c295d8230001064c81",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Instant Drink Mixes",
-        "id": "6903b0c295d8230001064c83",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Regional Favourites",
-        "id": "6903b0c295d8230001064c79",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Cold Coffee",
-        "id": "6903b0c295d8230001064c85",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Milk Based Drinks",
-        "id": "6903b0c295d8230001064c84",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Tea",
-        "id": "6903b0c295d8230001064cfa",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Instant Coffee",
-        "id": "6903b0c295d8230001064cfb",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Filter & Ground Coffee",
-        "id": "6903b0c295d8230001064cfc",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Drink Mixes",
-        "id": "6903b0c295d8230001064d01",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Green & Herbal Tea",
-        "id": "6903b0c295d8230001064cfd",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Cold Coffee",
-        "id": "6903b0c295d8230001064d00",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Regional Favourites",
-        "id": "6903b0c295d8230001064cfe",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Syrups & Mixes",
-        "id": "69b17a805011b80001ede85d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Milkshake & Smoothie",
-        "id": "6903b0c295d8230001064d04",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Cookies and Rusks",
-        "id": "6903b0c295d8230001064d07",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Premixes",
-        "id": "6903b0c295d8230001064d06",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Adult Nutrition",
-        "id": "6903b0c295d8230001064d03",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Top Deals",
-        "id": "69662b2901da4f00010080db",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Imported",
-        "id": "696e372795eb7700017f9a2b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Chocolate Spreads",
-        "id": "6903b0c295d8230001064ced",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Tomato Ketchup",
-        "id": "6903b0c295d8230001064cf0",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Peanut Butters",
-        "id": "6903b0c295d8230001064cec",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Jams",
-        "id": "6903b0c295d8230001064cf7",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Mayo & Spreads",
-        "id": "6903b0c295d8230001064cef",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Dips & Dressing",
-        "id": "6903b0c295d8230001064cf6",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Cooking Sauces",
-        "id": "6903b0c295d8230001064cf4",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Asian Sauces",
-        "id": "6903b0c295d8230001064cf3",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Honey and Cider Vineger",
-        "id": "6903b0c295d8230001064cee",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Regional Favourites",
-        "id": "6903b0c295d8230001064cf1",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Immunity & Energy Boosters",
-        "id": "6a57570521b41f0001ef459c",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Masks & Sanitizers",
-        "id": "6a57570521b41f0001ef459d",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Protein & Sports Nutrition",
-        "id": "6a574e8421b41f0001ef459a",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Infections & First Aid",
-        "id": "6903b10bd2c61b000112badc",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Gummies",
-        "id": "6a57570521b41f0001ef459e",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Weight Management",
-        "id": "6a57570521b41f0001ef459b",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Superfoods",
-        "id": "6a57570521b41f0001ef459f",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Allergy, Cough & Cold",
-        "id": "6a5528b584303b00011edd83",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
       }
     ],
     "personalCare": [
-      {
-        "category": "Bath and Body",
-        "name": "Moisturizing Creams",
-        "id": "6aabb3142c4bff0001cd84cd",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Soaps",
-        "id": "6903b10bd2c61b000112ba93",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Shower gel",
-        "id": "6903b10bd2c61b000112baa4",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Body Lotion & Oils",
-        "id": "6903b10bd2c61b000112ba9b",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Shampoo",
-        "id": "6903b10bd2c61b000112ba96",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Oral Care",
-        "id": "6aba135aa6fa090001aaa4dd",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Conditioner",
-        "id": "6903b10bd2c61b000112ba97",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Face Care",
-        "id": "6903b10bd2c61b000112ba95",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Sunscreen",
-        "id": "6aabb3142c4bff0001cd84cc",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Hand wash",
-        "id": "6aba135aa6fa090001aaa4de",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Fragrance & Talc",
-        "id": "6903b10bd2c61b000112ba9c",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Value Pack",
-        "id": "6aa954d1114a1800015f6063",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Mens Perfume",
-        "id": "6903b10bd2c61b000112ba9e",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Womens Perfume",
-        "id": "6903b10bd2c61b000112baa7",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Shaving brush and Kit",
-        "id": "6903b10bd2c61b000112baa2",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Shaving Foam and Cartridges",
-        "id": "6903b10bd2c61b000112baa3",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Bath Accessories",
-        "id": "6903b10bd2c61b000112ba98",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Bath & Beauty gifts",
-        "id": "6903b10bd2c61b000112ba9a",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Men Trimmers & Razors",
-        "id": "6903b10bd2c61b000112baa9",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Womens Deos",
-        "id": "6903b10bd2c61b000112baa6",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Mens Deos",
-        "id": "6903b10bd2c61b000112ba9d",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Women Trimmers & Razors",
-        "id": "6903b10bd2c61b000112baa8",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Multi groomers",
-        "id": "6903b10bd2c61b000112ba9f",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "After Shave",
-        "id": "6903b10bd2c61b000112ba99",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Women Hair Removal cream",
-        "id": "6903b10bd2c61b000112baa5",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Oils and Serums",
-        "id": "6903b10bd2c61b000112baad",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Shampoo",
-        "id": "6903b10bd2c61b000112baae",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Conditioners & Masks",
-        "id": "6903b10bd2c61b000112baaf",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Colour",
-        "id": "6903b10bd2c61b000112bab0",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Premium Brands",
-        "id": "6903b10bd2c61b000112bab1",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Styling Gels & Creams",
-        "id": "6903b10bd2c61b000112bab3",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Combs & Brushes",
-        "id": "6903b10bd2c61b000112bab4",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Dryers and Stylers",
-        "id": "6903b10bd2c61b000112bab5",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Supplements",
-        "id": "6903b10bd2c61b000112bab6",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
       {
         "category": "Skincare",
         "name": "Face wash and scrubs",
@@ -8252,6 +5323,105 @@
           "lifestyle",
           "clearance"
         ]
+      },
+      {
+        "category": "Makeup",
+        "name": "Lips",
+        "id": "6903b10bd2c61b000112bac2",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Makeup",
+        "name": "Eyes",
+        "id": "6903b10bd2c61b000112bac3",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Makeup",
+        "name": "Face",
+        "id": "6903b10bd2c61b000112bac5",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Makeup",
+        "name": "Nails",
+        "id": "6903b10bd2c61b000112bac7",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Makeup",
+        "name": "Tools & Brushes",
+        "id": "6903b10bd2c61b000112bac8",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Makeup",
+        "name": "Beauty Supplements",
+        "id": "6903b10bd2c61b000112bac9",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Sexual Wellness",
+        "name": "Condoms",
+        "id": "6903b10bd2c61b000112bad4",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Sexual Wellness",
+        "name": "Lubricants",
+        "id": "6903b10bd2c61b000112bad5",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Sexual Wellness",
+        "name": "Massagers",
+        "id": "6903b10bd2c61b000112bad6",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Sexual Wellness",
+        "name": "Enhancers",
+        "id": "6903b10bd2c61b000112bad7",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
+      },
+      {
+        "category": "Sexual Wellness",
+        "name": "Gift Kits",
+        "id": "6903b10bd2c61b000112bad8",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "clearance"
+        ]
       }
     ],
     "household": [
@@ -8874,58 +6044,6 @@
       "count": 15
     },
     {
-      "category": "Chocolates",
-      "count": 11
-    },
-    {
-      "category": "Sweet Corner",
-      "count": 15
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "count": 13
-    },
-    {
-      "category": "Chips and Namkeens",
-      "count": 12
-    },
-    {
-      "category": "Noodles, Pasta, Vermicelli",
-      "count": 9
-    },
-    {
-      "category": "Frozen Food",
-      "count": 10
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "count": 13
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "count": 19
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "count": 14
-    },
-    {
-      "category": "Sauces and Spreads",
-      "count": 10
-    },
-    {
-      "category": "Health and Pharma",
-      "count": 8
-    },
-    {
-      "category": "Bath and Body",
-      "count": 25
-    },
-    {
-      "category": "Hair Care",
-      "count": 9
-    },
-    {
       "category": "Skincare",
       "count": 7
     },
@@ -8956,15 +6074,214 @@
     {
       "category": "Cleaners and Repellents",
       "count": 21
+    },
+    {
+      "category": "Makeup",
+      "count": 6
+    },
+    {
+      "category": "Sexual Wellness",
+      "count": 5
     }
   ],
   "categoriesWithoutSubcategories": [
-    "Makeup",
-    "Sexual Wellness"
+    "Chocolates",
+    "Sweet Corner",
+    "Biscuits and Cakes",
+    "Chips and Namkeens",
+    "Noodles, Pasta, Vermicelli",
+    "Frozen Food",
+    "Dry Fruits and Seeds Mix",
+    "Cold Drinks and Juices",
+    "Tea, Coffee and Milk drinks",
+    "Sauces and Spreads",
+    "Health and Pharma",
+    "Bath and Body",
+    "Hair Care"
   ],
   "emptyCategoryDiagnostics": [
     {
-      "category": "Makeup",
+      "category": "Chocolates",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Sweet Corner",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Biscuits and Cakes",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Chips and Namkeens",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Noodles, Pasta, Vermicelli",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Frozen Food",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Dry Fruits and Seeds Mix",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Cold Drinks and Juices",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Tea, Coffee and Milk drinks",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Sauces and Spreads",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Health and Pharma",
       "taxonomyType": "taxonomy 14",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
@@ -8982,7 +6299,25 @@
       }
     },
     {
-      "category": "Sexual Wellness",
+      "category": "Bath and Body",
+      "taxonomyType": "taxonomy 14",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Hair Care",
       "taxonomyType": "taxonomy 14",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
