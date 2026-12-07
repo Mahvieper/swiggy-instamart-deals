@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T20:39:00.501Z",
+  "updatedAt": "2026-12-07T01:58:43.699Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
     "attemptedCategories": 32,
     "successfulCategories": 32,
-    "categoriesWithSubcategories": 26,
-    "categoriesWithoutSubcategories": 6,
+    "categoriesWithSubcategories": 18,
+    "categoriesWithoutSubcategories": 14,
     "failedCategories": 0,
     "discoveredCategories": 32,
-    "discoveredSubcategories": 338,
+    "discoveredSubcategories": 240,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -147,6 +147,15 @@
   "subcategories": [
     {
       "category": "Fresh Vegetables",
+      "name": "Top deals",
+      "id": "6b139357ddf4a20001db7cd2",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
       "name": "Fresh Vegetables",
       "id": "6822eeeded32000001e25aa2",
       "taxonomyType": "Speciality taxonomy 1",
@@ -230,6 +239,15 @@
       "category": "Fresh Vegetables",
       "name": "Fresh Fruits",
       "id": "6822eeeded32000001e25aad",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Top deals",
+      "id": "6b139357ddf4a20001db7cd3",
       "taxonomyType": "Speciality taxonomy 1",
       "campaigns": [
         "fresh"
@@ -957,7 +975,7 @@
     },
     {
       "category": "Cereals and Breakfast",
-      "name": "Cakes & Cookies Hampers",
+      "name": "Honey",
       "id": "6b096e1bccbb7e00011c2218",
       "taxonomyType": "taxonomy 5",
       "campaigns": [
@@ -1308,6 +1326,33 @@
     },
     {
       "category": "Sweet Corner",
+      "name": "Plum cakes",
+      "id": "6b127e83500937000115430f",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Flavoured Cakes",
+      "id": "6b127e835009370001154310",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Icecream Cakes",
+      "id": "6b1281b4f28c450001730eeb",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
       "name": "Kaju Katli & Barfi",
       "id": "693f772b01a77200013e2a09",
       "taxonomyType": "taxonomy 10",
@@ -1319,6 +1364,15 @@
       "category": "Sweet Corner",
       "name": "Pedhas",
       "id": "693f772b01a77200013e2a12",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Baking Needs",
+      "id": "6b1281b4f28c450001730eec",
       "taxonomyType": "taxonomy 10",
       "campaigns": [
         "treats"
@@ -2250,985 +2304,19 @@
       "campaigns": [
         "beverages"
       ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Chocolate Spreads",
-      "id": "6903b0c295d8230001064ced",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Tomato Ketchup",
-      "id": "6903b0c295d8230001064cf0",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Peanut Butters",
-      "id": "6903b0c295d8230001064cec",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Jams",
-      "id": "6903b0c295d8230001064cf7",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Mayo & Spreads",
-      "id": "6903b0c295d8230001064cef",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Dips & Dressing",
-      "id": "6903b0c295d8230001064cf6",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Cooking Sauces",
-      "id": "6903b0c295d8230001064cf4",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Asian Sauces",
-      "id": "6903b0c295d8230001064cf3",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Honey and Cider Vineger",
-      "id": "6903b0c295d8230001064cee",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Sauces and Spreads",
-      "name": "Regional Favourites",
-      "id": "6903b0c295d8230001064cf1",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Immunity & Energy Boosters",
-      "id": "6a57570521b41f0001ef459c",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Masks & Sanitizers",
-      "id": "6a57570521b41f0001ef459d",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Protein & Sports Nutrition",
-      "id": "6a574e8421b41f0001ef459a",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Infections & First Aid",
-      "id": "6903b10bd2c61b000112badc",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Gummies",
-      "id": "6a57570521b41f0001ef459e",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Weight Management",
-      "id": "6a57570521b41f0001ef459b",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Superfoods",
-      "id": "6a57570521b41f0001ef459f",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Allergy, Cough & Cold",
-      "id": "6a5528b584303b00011edd83",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Moisturizing Creams",
-      "id": "6aabb3142c4bff0001cd84cd",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Soaps",
-      "id": "6903b10bd2c61b000112ba93",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Shower gel",
-      "id": "6903b10bd2c61b000112baa4",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Body Lotion & Oils",
-      "id": "6903b10bd2c61b000112ba9b",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Shampoo",
-      "id": "6903b10bd2c61b000112ba96",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Oral Care",
-      "id": "6aba135aa6fa090001aaa4dd",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Conditioner",
-      "id": "6903b10bd2c61b000112ba97",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Face Care",
-      "id": "6903b10bd2c61b000112ba95",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Sunscreen",
-      "id": "6aabb3142c4bff0001cd84cc",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Hand wash",
-      "id": "6aba135aa6fa090001aaa4de",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Fragrance & Talc",
-      "id": "6903b10bd2c61b000112ba9c",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Value Pack",
-      "id": "6aa954d1114a1800015f6063",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Mens Perfume",
-      "id": "6903b10bd2c61b000112ba9e",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Womens Perfume",
-      "id": "6903b10bd2c61b000112baa7",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Shaving brush and Kit",
-      "id": "6903b10bd2c61b000112baa2",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Shaving Foam and Cartridges",
-      "id": "6903b10bd2c61b000112baa3",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Bath Accessories",
-      "id": "6903b10bd2c61b000112ba98",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Bath & Beauty gifts",
-      "id": "6903b10bd2c61b000112ba9a",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Men Trimmers & Razors",
-      "id": "6903b10bd2c61b000112baa9",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Womens Deos",
-      "id": "6903b10bd2c61b000112baa6",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Mens Deos",
-      "id": "6903b10bd2c61b000112ba9d",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Women Trimmers & Razors",
-      "id": "6903b10bd2c61b000112baa8",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Multi groomers",
-      "id": "6903b10bd2c61b000112ba9f",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "After Shave",
-      "id": "6903b10bd2c61b000112ba99",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Bath and Body",
-      "name": "Women Hair Removal cream",
-      "id": "6903b10bd2c61b000112baa5",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Oils and Serums",
-      "id": "6903b10bd2c61b000112baad",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Shampoo",
-      "id": "6903b10bd2c61b000112baae",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Conditioners & Masks",
-      "id": "6903b10bd2c61b000112baaf",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Colour",
-      "id": "6903b10bd2c61b000112bab0",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Premium Brands",
-      "id": "6903b10bd2c61b000112bab1",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Styling Gels & Creams",
-      "id": "6903b10bd2c61b000112bab3",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Combs & Brushes",
-      "id": "6903b10bd2c61b000112bab4",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Dryers and Stylers",
-      "id": "6903b10bd2c61b000112bab5",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Hair Care",
-      "name": "Hair Supplements",
-      "id": "6903b10bd2c61b000112bab6",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Skincare",
-      "name": "Face wash and scrubs",
-      "id": "6903b10bd2c61b000112bab8",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Skincare",
-      "name": "Masks & Cleansers",
-      "id": "6903b10bd2c61b000112bab9",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Skincare",
-      "name": "Serums, Toners",
-      "id": "6903b10bd2c61b000112baba",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Skincare",
-      "name": "Creams & Moisturizers",
-      "id": "6903b10bd2c61b000112babb",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Skincare",
-      "name": "Sunscreen",
-      "id": "6903b10bd2c61b000112babc",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Skincare",
-      "name": "Body Lotions",
-      "id": "6903b10bd2c61b000112babe",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Skincare",
-      "name": "Beauty Supplements",
-      "id": "6903b10bd2c61b000112babf",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Feminine Hygiene",
-      "name": "Sanitary Pads",
-      "id": "6903b10bd2c61b000112bacc",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Feminine Hygiene",
-      "name": "Period Panties and Liners",
-      "id": "6903b10bd2c61b000112bacd",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Feminine Hygiene",
-      "name": "Hair Removal",
-      "id": "6903b10bd2c61b000112bace",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Feminine Hygiene",
-      "name": "Menstrual Cups and Tampons",
-      "id": "6903b10bd2c61b000112bacf",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Feminine Hygiene",
-      "name": "Intimate Wipes and Wash",
-      "id": "6903b10bd2c61b000112bad1",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Feminine Hygiene",
-      "name": "Disposal Bags and Cramp Relief",
-      "id": "6903b10bd2c61b000112bad2",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "personalCare"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Baby Diapers",
-      "id": "6903b10bd2c61b000112baef",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Baby Food and Formula",
-      "id": "6903b10bd2c61b000112baf0",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Baby Bathing",
-      "id": "6903b10bd2c61b000112baf1",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Baby Wipes",
-      "id": "6903b10bd2c61b000112baf2",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Baby Cream & Lotions",
-      "id": "6903b10bd2c61b000112baf4",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Gifts & More",
-      "id": "6903b10bd2c61b000112bafc",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Feeding and Teething Needs",
-      "id": "6903b10bd2c61b000112baf8",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Baby Oil and Talc",
-      "id": "6903b10bd2c61b000112baf6",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Baby Hygiene",
-      "id": "6903b10bd2c61b000112bafa",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Books and Toys",
-      "id": "6903b10bd2c61b000112baf9",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Baby Oral Care",
-      "id": "6903b10bd2c61b000112baf5",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Travel Needs & Baby Gears",
-      "id": "6903b10bd2c61b000112bafe",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Baby Pharma",
-      "id": "6903b10bd2c61b000112baf7",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Clothes & Accessories",
-      "id": "6903b10bd2c61b000112bafb",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Mom Care",
-      "id": "6903b10bd2c61b000112bafd",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Baby Care",
-      "name": "Switch",
-      "id": "6ad86af4aa276200012dadce",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Die-cast cars",
-      "id": "69bcff6db56c7a0001b3e7a8",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Cute Stationery",
-      "id": "6a181a584ad6960001549a58",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Safe play toys",
-      "id": "69bcff6db56c7a0001b3e7a7",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Screen Time Replacement",
-      "id": "6a181a584ad6960001549a59",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Pen,Pencils and markers",
-      "id": "6903b179fe6d7500013a0d54",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Toy cars and guns",
-      "id": "6903b179fe6d7500013a0d47",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Notebooks and Diaries",
-      "id": "6903b179fe6d7500013a0d52",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Card and Board Games",
-      "id": "6903b179fe6d7500013a0d45",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "School supplies",
-      "id": "6903b179fe6d7500013a0d55",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Soft Toys",
-      "id": "6903b179fe6d7500013a0d56",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Office stationery",
-      "id": "6903b179fe6d7500013a0d53",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Dolls & pretend kits",
-      "id": "6903b179fe6d7500013a0d51",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Colouring Supplies",
-      "id": "6903b179fe6d7500013a0d50",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Action Figurines",
-      "id": "6903b179fe6d7500013a0d4a",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Building Blocks, Puzzles & More",
-      "id": "6903b179fe6d7500013a0d48",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Art & Craft",
-      "id": "6903b179fe6d7500013a0d49",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Baby & Musical toys",
-      "id": "6903b179fe6d7500013a0d4d",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Outdoor Toys",
-      "id": "6903b179fe6d7500013a0d4b",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Tiffin & Lunch boxes",
-      "id": "6903b179fe6d7500013a0d57",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "STEM & Learning",
-      "id": "6903b179fe6d7500013a0d46",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Scooters and Ride ons",
-      "id": "6903b179fe6d7500013a0d4c",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Bags",
-      "id": "6903b179fe6d7500013a0d4e",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
-    },
-    {
-      "category": "Toys and Stationery",
-      "name": "Books",
-      "id": "6903b179fe6d7500013a0d4f",
-      "taxonomyType": "IM Meatsy",
-      "campaigns": [
-        "lifestyle",
-        "clearance"
-      ]
     }
   ],
   "campaigns": {
     "fresh": [
+      {
+        "category": "Fresh Vegetables",
+        "name": "Top deals",
+        "id": "6b139357ddf4a20001db7cd2",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
       {
         "category": "Fresh Vegetables",
         "name": "Fresh Vegetables",
@@ -3314,6 +2402,15 @@
         "category": "Fresh Vegetables",
         "name": "Fresh Fruits",
         "id": "6822eeeded32000001e25aad",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Top deals",
+        "id": "6b139357ddf4a20001db7cd3",
         "taxonomyType": "Speciality taxonomy 1",
         "campaigns": [
           "fresh"
@@ -4043,7 +3140,7 @@
       },
       {
         "category": "Cereals and Breakfast",
-        "name": "Cakes & Cookies Hampers",
+        "name": "Honey",
         "id": "6b096e1bccbb7e00011c2218",
         "taxonomyType": "taxonomy 5",
         "campaigns": [
@@ -4396,6 +3493,33 @@
       },
       {
         "category": "Sweet Corner",
+        "name": "Plum cakes",
+        "id": "6b127e83500937000115430f",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Flavoured Cakes",
+        "id": "6b127e835009370001154310",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Icecream Cakes",
+        "id": "6b1281b4f28c450001730eeb",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
         "name": "Kaju Katli & Barfi",
         "id": "693f772b01a77200013e2a09",
         "taxonomyType": "taxonomy 10",
@@ -4407,6 +3531,15 @@
         "category": "Sweet Corner",
         "name": "Pedhas",
         "id": "693f772b01a77200013e2a12",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Baking Needs",
+        "id": "6b1281b4f28c450001730eec",
         "taxonomyType": "taxonomy 10",
         "campaigns": [
           "treats"
@@ -5342,1388 +4475,17 @@
         "campaigns": [
           "beverages"
         ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Chocolate Spreads",
-        "id": "6903b0c295d8230001064ced",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Tomato Ketchup",
-        "id": "6903b0c295d8230001064cf0",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Peanut Butters",
-        "id": "6903b0c295d8230001064cec",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Jams",
-        "id": "6903b0c295d8230001064cf7",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Mayo & Spreads",
-        "id": "6903b0c295d8230001064cef",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Dips & Dressing",
-        "id": "6903b0c295d8230001064cf6",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Cooking Sauces",
-        "id": "6903b0c295d8230001064cf4",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Asian Sauces",
-        "id": "6903b0c295d8230001064cf3",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Honey and Cider Vineger",
-        "id": "6903b0c295d8230001064cee",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Sauces and Spreads",
-        "name": "Regional Favourites",
-        "id": "6903b0c295d8230001064cf1",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Immunity & Energy Boosters",
-        "id": "6a57570521b41f0001ef459c",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Masks & Sanitizers",
-        "id": "6a57570521b41f0001ef459d",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Protein & Sports Nutrition",
-        "id": "6a574e8421b41f0001ef459a",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Infections & First Aid",
-        "id": "6903b10bd2c61b000112badc",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Gummies",
-        "id": "6a57570521b41f0001ef459e",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Weight Management",
-        "id": "6a57570521b41f0001ef459b",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Superfoods",
-        "id": "6a57570521b41f0001ef459f",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
-        "name": "Allergy, Cough & Cold",
-        "id": "6a5528b584303b00011edd83",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      }
-    ],
-    "personalCare": [
-      {
-        "category": "Bath and Body",
-        "name": "Moisturizing Creams",
-        "id": "6aabb3142c4bff0001cd84cd",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Soaps",
-        "id": "6903b10bd2c61b000112ba93",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Shower gel",
-        "id": "6903b10bd2c61b000112baa4",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Body Lotion & Oils",
-        "id": "6903b10bd2c61b000112ba9b",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Shampoo",
-        "id": "6903b10bd2c61b000112ba96",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Oral Care",
-        "id": "6aba135aa6fa090001aaa4dd",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Conditioner",
-        "id": "6903b10bd2c61b000112ba97",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Face Care",
-        "id": "6903b10bd2c61b000112ba95",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Sunscreen",
-        "id": "6aabb3142c4bff0001cd84cc",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Hand wash",
-        "id": "6aba135aa6fa090001aaa4de",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Fragrance & Talc",
-        "id": "6903b10bd2c61b000112ba9c",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Value Pack",
-        "id": "6aa954d1114a1800015f6063",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Mens Perfume",
-        "id": "6903b10bd2c61b000112ba9e",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Womens Perfume",
-        "id": "6903b10bd2c61b000112baa7",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Shaving brush and Kit",
-        "id": "6903b10bd2c61b000112baa2",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Shaving Foam and Cartridges",
-        "id": "6903b10bd2c61b000112baa3",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Bath Accessories",
-        "id": "6903b10bd2c61b000112ba98",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Bath & Beauty gifts",
-        "id": "6903b10bd2c61b000112ba9a",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Men Trimmers & Razors",
-        "id": "6903b10bd2c61b000112baa9",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Womens Deos",
-        "id": "6903b10bd2c61b000112baa6",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Mens Deos",
-        "id": "6903b10bd2c61b000112ba9d",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Women Trimmers & Razors",
-        "id": "6903b10bd2c61b000112baa8",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Multi groomers",
-        "id": "6903b10bd2c61b000112ba9f",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "After Shave",
-        "id": "6903b10bd2c61b000112ba99",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Bath and Body",
-        "name": "Women Hair Removal cream",
-        "id": "6903b10bd2c61b000112baa5",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Oils and Serums",
-        "id": "6903b10bd2c61b000112baad",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Shampoo",
-        "id": "6903b10bd2c61b000112baae",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Conditioners & Masks",
-        "id": "6903b10bd2c61b000112baaf",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Colour",
-        "id": "6903b10bd2c61b000112bab0",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Premium Brands",
-        "id": "6903b10bd2c61b000112bab1",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Styling Gels & Creams",
-        "id": "6903b10bd2c61b000112bab3",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Combs & Brushes",
-        "id": "6903b10bd2c61b000112bab4",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Dryers and Stylers",
-        "id": "6903b10bd2c61b000112bab5",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Hair Care",
-        "name": "Hair Supplements",
-        "id": "6903b10bd2c61b000112bab6",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Skincare",
-        "name": "Face wash and scrubs",
-        "id": "6903b10bd2c61b000112bab8",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Skincare",
-        "name": "Masks & Cleansers",
-        "id": "6903b10bd2c61b000112bab9",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Skincare",
-        "name": "Serums, Toners",
-        "id": "6903b10bd2c61b000112baba",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Skincare",
-        "name": "Creams & Moisturizers",
-        "id": "6903b10bd2c61b000112babb",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Skincare",
-        "name": "Sunscreen",
-        "id": "6903b10bd2c61b000112babc",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Skincare",
-        "name": "Body Lotions",
-        "id": "6903b10bd2c61b000112babe",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Skincare",
-        "name": "Beauty Supplements",
-        "id": "6903b10bd2c61b000112babf",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Feminine Hygiene",
-        "name": "Sanitary Pads",
-        "id": "6903b10bd2c61b000112bacc",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Feminine Hygiene",
-        "name": "Period Panties and Liners",
-        "id": "6903b10bd2c61b000112bacd",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Feminine Hygiene",
-        "name": "Hair Removal",
-        "id": "6903b10bd2c61b000112bace",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Feminine Hygiene",
-        "name": "Menstrual Cups and Tampons",
-        "id": "6903b10bd2c61b000112bacf",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Feminine Hygiene",
-        "name": "Intimate Wipes and Wash",
-        "id": "6903b10bd2c61b000112bad1",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      },
-      {
-        "category": "Feminine Hygiene",
-        "name": "Disposal Bags and Cramp Relief",
-        "id": "6903b10bd2c61b000112bad2",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "personalCare"
-        ]
-      }
-    ],
-    "lifestyle": [
-      {
-        "category": "Baby Care",
-        "name": "Baby Diapers",
-        "id": "6903b10bd2c61b000112baef",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Food and Formula",
-        "id": "6903b10bd2c61b000112baf0",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Bathing",
-        "id": "6903b10bd2c61b000112baf1",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Wipes",
-        "id": "6903b10bd2c61b000112baf2",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Cream & Lotions",
-        "id": "6903b10bd2c61b000112baf4",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Gifts & More",
-        "id": "6903b10bd2c61b000112bafc",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Feeding and Teething Needs",
-        "id": "6903b10bd2c61b000112baf8",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Oil and Talc",
-        "id": "6903b10bd2c61b000112baf6",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Hygiene",
-        "id": "6903b10bd2c61b000112bafa",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Books and Toys",
-        "id": "6903b10bd2c61b000112baf9",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Oral Care",
-        "id": "6903b10bd2c61b000112baf5",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Travel Needs & Baby Gears",
-        "id": "6903b10bd2c61b000112bafe",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Pharma",
-        "id": "6903b10bd2c61b000112baf7",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Clothes & Accessories",
-        "id": "6903b10bd2c61b000112bafb",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Mom Care",
-        "id": "6903b10bd2c61b000112bafd",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Switch",
-        "id": "6ad86af4aa276200012dadce",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Die-cast cars",
-        "id": "69bcff6db56c7a0001b3e7a8",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Cute Stationery",
-        "id": "6a181a584ad6960001549a58",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Safe play toys",
-        "id": "69bcff6db56c7a0001b3e7a7",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Screen Time Replacement",
-        "id": "6a181a584ad6960001549a59",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Pen,Pencils and markers",
-        "id": "6903b179fe6d7500013a0d54",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Toy cars and guns",
-        "id": "6903b179fe6d7500013a0d47",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Notebooks and Diaries",
-        "id": "6903b179fe6d7500013a0d52",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Card and Board Games",
-        "id": "6903b179fe6d7500013a0d45",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "School supplies",
-        "id": "6903b179fe6d7500013a0d55",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Soft Toys",
-        "id": "6903b179fe6d7500013a0d56",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Office stationery",
-        "id": "6903b179fe6d7500013a0d53",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Dolls & pretend kits",
-        "id": "6903b179fe6d7500013a0d51",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Colouring Supplies",
-        "id": "6903b179fe6d7500013a0d50",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Action Figurines",
-        "id": "6903b179fe6d7500013a0d4a",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Building Blocks, Puzzles & More",
-        "id": "6903b179fe6d7500013a0d48",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Art & Craft",
-        "id": "6903b179fe6d7500013a0d49",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Baby & Musical toys",
-        "id": "6903b179fe6d7500013a0d4d",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Outdoor Toys",
-        "id": "6903b179fe6d7500013a0d4b",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Tiffin & Lunch boxes",
-        "id": "6903b179fe6d7500013a0d57",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "STEM & Learning",
-        "id": "6903b179fe6d7500013a0d46",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Scooters and Ride ons",
-        "id": "6903b179fe6d7500013a0d4c",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Bags",
-        "id": "6903b179fe6d7500013a0d4e",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Books",
-        "id": "6903b179fe6d7500013a0d4f",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      }
-    ],
-    "clearance": [
-      {
-        "category": "Baby Care",
-        "name": "Baby Diapers",
-        "id": "6903b10bd2c61b000112baef",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Food and Formula",
-        "id": "6903b10bd2c61b000112baf0",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Bathing",
-        "id": "6903b10bd2c61b000112baf1",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Wipes",
-        "id": "6903b10bd2c61b000112baf2",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Cream & Lotions",
-        "id": "6903b10bd2c61b000112baf4",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Gifts & More",
-        "id": "6903b10bd2c61b000112bafc",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Feeding and Teething Needs",
-        "id": "6903b10bd2c61b000112baf8",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Oil and Talc",
-        "id": "6903b10bd2c61b000112baf6",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Hygiene",
-        "id": "6903b10bd2c61b000112bafa",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Books and Toys",
-        "id": "6903b10bd2c61b000112baf9",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Oral Care",
-        "id": "6903b10bd2c61b000112baf5",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Travel Needs & Baby Gears",
-        "id": "6903b10bd2c61b000112bafe",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Baby Pharma",
-        "id": "6903b10bd2c61b000112baf7",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Clothes & Accessories",
-        "id": "6903b10bd2c61b000112bafb",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Mom Care",
-        "id": "6903b10bd2c61b000112bafd",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Baby Care",
-        "name": "Switch",
-        "id": "6ad86af4aa276200012dadce",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Die-cast cars",
-        "id": "69bcff6db56c7a0001b3e7a8",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Cute Stationery",
-        "id": "6a181a584ad6960001549a58",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Safe play toys",
-        "id": "69bcff6db56c7a0001b3e7a7",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Screen Time Replacement",
-        "id": "6a181a584ad6960001549a59",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Pen,Pencils and markers",
-        "id": "6903b179fe6d7500013a0d54",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Toy cars and guns",
-        "id": "6903b179fe6d7500013a0d47",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Notebooks and Diaries",
-        "id": "6903b179fe6d7500013a0d52",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Card and Board Games",
-        "id": "6903b179fe6d7500013a0d45",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "School supplies",
-        "id": "6903b179fe6d7500013a0d55",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Soft Toys",
-        "id": "6903b179fe6d7500013a0d56",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Office stationery",
-        "id": "6903b179fe6d7500013a0d53",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Dolls & pretend kits",
-        "id": "6903b179fe6d7500013a0d51",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Colouring Supplies",
-        "id": "6903b179fe6d7500013a0d50",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Action Figurines",
-        "id": "6903b179fe6d7500013a0d4a",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Building Blocks, Puzzles & More",
-        "id": "6903b179fe6d7500013a0d48",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Art & Craft",
-        "id": "6903b179fe6d7500013a0d49",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Baby & Musical toys",
-        "id": "6903b179fe6d7500013a0d4d",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Outdoor Toys",
-        "id": "6903b179fe6d7500013a0d4b",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Tiffin & Lunch boxes",
-        "id": "6903b179fe6d7500013a0d57",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "STEM & Learning",
-        "id": "6903b179fe6d7500013a0d46",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Scooters and Ride ons",
-        "id": "6903b179fe6d7500013a0d4c",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Bags",
-        "id": "6903b179fe6d7500013a0d4e",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
-      },
-      {
-        "category": "Toys and Stationery",
-        "name": "Books",
-        "id": "6903b179fe6d7500013a0d4f",
-        "taxonomyType": "IM Meatsy",
-        "campaigns": [
-          "lifestyle",
-          "clearance"
-        ]
       }
     ]
   },
   "categoriesWithSubcategories": [
     {
       "category": "Fresh Vegetables",
-      "count": 10
+      "count": 11
     },
     {
       "category": "Fresh Fruits",
-      "count": 11
+      "count": 12
     },
     {
       "category": "Dairy, Bread and Eggs",
@@ -6759,7 +4521,7 @@
     },
     {
       "category": "Sweet Corner",
-      "count": 15
+      "count": 19
     },
     {
       "category": "Biscuits and Cakes",
@@ -6788,49 +4550,151 @@
     {
       "category": "Tea, Coffee and Milk drinks",
       "count": 14
-    },
-    {
-      "category": "Sauces and Spreads",
-      "count": 10
-    },
-    {
-      "category": "Health and Pharma",
-      "count": 8
-    },
-    {
-      "category": "Bath and Body",
-      "count": 25
-    },
-    {
-      "category": "Hair Care",
-      "count": 9
-    },
-    {
-      "category": "Skincare",
-      "count": 7
-    },
-    {
-      "category": "Feminine Hygiene",
-      "count": 6
-    },
-    {
-      "category": "Baby Care",
-      "count": 16
-    },
-    {
-      "category": "Toys and Stationery",
-      "count": 23
     }
   ],
   "categoriesWithoutSubcategories": [
+    "Sauces and Spreads",
+    "Health and Pharma",
+    "Bath and Body",
+    "Hair Care",
+    "Skincare",
+    "Feminine Hygiene",
+    "Baby Care",
     "Home and Kitchen",
     "Electronics and Appliances",
+    "Toys and Stationery",
     "Fashion",
     "Cleaners and Repellents",
     "Makeup",
     "Sexual Wellness"
   ],
   "emptyCategoryDiagnostics": [
+    {
+      "category": "Sauces and Spreads",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Health and Pharma",
+      "taxonomyType": "taxonomy 14",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Bath and Body",
+      "taxonomyType": "taxonomy 14",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Hair Care",
+      "taxonomyType": "taxonomy 14",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Skincare",
+      "taxonomyType": "taxonomy 14",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Feminine Hygiene",
+      "taxonomyType": "taxonomy 14",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Baby Care",
+      "taxonomyType": "taxonomy 14",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
     {
       "category": "Home and Kitchen",
       "taxonomyType": "IM Meatsy",
@@ -6851,6 +4715,24 @@
     },
     {
       "category": "Electronics and Appliances",
+      "taxonomyType": "IM Meatsy",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Toys and Stationery",
       "taxonomyType": "IM Meatsy",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
