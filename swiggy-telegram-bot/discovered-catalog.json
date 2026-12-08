@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T01:58:43.699Z",
+  "updatedAt": "2026-12-08T06:50:34.053Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
-    "attemptedCategories": 32,
-    "successfulCategories": 32,
-    "categoriesWithSubcategories": 18,
-    "categoriesWithoutSubcategories": 14,
+    "attemptedCategories": 35,
+    "successfulCategories": 35,
+    "categoriesWithSubcategories": 15,
+    "categoriesWithoutSubcategories": 20,
     "failedCategories": 0,
-    "discoveredCategories": 32,
-    "discoveredSubcategories": 240,
+    "discoveredCategories": 35,
+    "discoveredSubcategories": 192,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -142,18 +142,21 @@
     {
       "name": "Sexual Wellness",
       "taxonomyType": "taxonomy 14"
+    },
+    {
+      "name": "Puja Store",
+      "taxonomyType": "IM Meatsy"
+    },
+    {
+      "name": "Pet Supplies",
+      "taxonomyType": "IM Meatsy"
+    },
+    {
+      "name": "Sports and Fitness",
+      "taxonomyType": "IM Meatsy"
     }
   ],
   "subcategories": [
-    {
-      "category": "Fresh Vegetables",
-      "name": "Top deals",
-      "id": "6b139357ddf4a20001db7cd2",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
     {
       "category": "Fresh Vegetables",
       "name": "Fresh Vegetables",
@@ -239,15 +242,6 @@
       "category": "Fresh Vegetables",
       "name": "Fresh Fruits",
       "id": "6822eeeded32000001e25aad",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Top deals",
-      "id": "6b139357ddf4a20001db7cd3",
       "taxonomyType": "Speciality taxonomy 1",
       "campaigns": [
         "fresh"
@@ -1890,433 +1884,10 @@
       "campaigns": [
         "munchies"
       ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Cashews",
-      "id": "69492e33cfaac00001f0780f",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Almonds",
-      "id": "6949160474f4c20001b6be00",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Great Saving packs",
-      "id": "6afd52c504e0a4000149bb3d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Top Deals",
-      "id": "6a22540b25164200017a8659",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Mixed Dry Fruits",
-      "id": "6949160474f4c20001b6bdff",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Pista & Walnuts",
-      "id": "69492e33cfaac00001f07812",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Nuts and Seeds Mix",
-      "id": "69492e33cfaac00001f07815",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Dates",
-      "id": "69492e33cfaac00001f07810",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Dried Fruits and Berries",
-      "id": "69492e33cfaac00001f07814",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Makhana and Seeds",
-      "id": "69492e33cfaac00001f07813",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Dryfruits Gift Boxes",
-      "id": "6a8ff3fb479ae600017590a6",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Premium dry Fruits",
-      "id": "6970b51fb9ed3d00010081ee",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "name": "Premium Range",
-      "id": "6afd52c504e0a4000149bb3e",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "munchies"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Soft Drinks",
-      "id": "6903b0c295d8230001064c75",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Juices and Fruit Drinks",
-      "id": "6903b0c295d8230001064c76",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Caffeinated Beverages",
-      "id": "6903b0c295d8230001064c77",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Hydration Drinks",
-      "id": "6a6b063ad570db00013754da",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Mango Drinks",
-      "id": "6903b0c295d8230001064c7f",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Coconut Water",
-      "id": "6903b0c295d8230001064c80",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Water and Ice Cubes",
-      "id": "6903b0c295d8230001064c7d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Soda and Mixers",
-      "id": "6903b0c295d8230001064c78",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Ice Tea & Kombucha",
-      "id": "6903b0c295d8230001064c7c",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Diet Soft Drinks",
-      "id": "6903b0c295d8230001064c7e",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Non Alcoholic Beverages",
-      "id": "6903b0c295d8230001064c7b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Chilled",
-      "id": "692eadd0910d9f000100c2c0",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Party Packs",
-      "id": "69a17c7d5011b80001ede83c",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Hydration",
-      "id": "6903b0c295d8230001064c82",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Fresh Juices",
-      "id": "6903b0c295d8230001064c81",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Instant Drink Mixes",
-      "id": "6903b0c295d8230001064c83",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Regional Favourites",
-      "id": "6903b0c295d8230001064c79",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Cold Coffee",
-      "id": "6903b0c295d8230001064c85",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Milk Based Drinks",
-      "id": "6903b0c295d8230001064c84",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Tea",
-      "id": "6903b0c295d8230001064cfa",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Instant Coffee",
-      "id": "6903b0c295d8230001064cfb",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Filter & Ground Coffee",
-      "id": "6903b0c295d8230001064cfc",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Drink Mixes",
-      "id": "6903b0c295d8230001064d01",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Green & Herbal Tea",
-      "id": "6903b0c295d8230001064cfd",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Cold Coffee",
-      "id": "6903b0c295d8230001064d00",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Regional Favourites",
-      "id": "6903b0c295d8230001064cfe",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Syrups & Mixes",
-      "id": "69b17a805011b80001ede85d",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Milkshake & Smoothie",
-      "id": "6903b0c295d8230001064d04",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Cookies and Rusks",
-      "id": "6903b0c295d8230001064d07",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Premixes",
-      "id": "6903b0c295d8230001064d06",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Adult Nutrition",
-      "id": "6903b0c295d8230001064d03",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Top Deals",
-      "id": "69662b2901da4f00010080db",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "name": "Imported",
-      "id": "696e372795eb7700017f9a2b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
     }
   ],
   "campaigns": {
     "fresh": [
-      {
-        "category": "Fresh Vegetables",
-        "name": "Top deals",
-        "id": "6b139357ddf4a20001db7cd2",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
       {
         "category": "Fresh Vegetables",
         "name": "Fresh Vegetables",
@@ -2402,15 +1973,6 @@
         "category": "Fresh Vegetables",
         "name": "Fresh Fruits",
         "id": "6822eeeded32000001e25aad",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Top deals",
-        "id": "6b139357ddf4a20001db7cd3",
         "taxonomyType": "Speciality taxonomy 1",
         "campaigns": [
           "fresh"
@@ -4059,433 +3621,17 @@
         "campaigns": [
           "munchies"
         ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Cashews",
-        "id": "69492e33cfaac00001f0780f",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Almonds",
-        "id": "6949160474f4c20001b6be00",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Great Saving packs",
-        "id": "6afd52c504e0a4000149bb3d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Top Deals",
-        "id": "6a22540b25164200017a8659",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Mixed Dry Fruits",
-        "id": "6949160474f4c20001b6bdff",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Pista & Walnuts",
-        "id": "69492e33cfaac00001f07812",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Nuts and Seeds Mix",
-        "id": "69492e33cfaac00001f07815",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Dates",
-        "id": "69492e33cfaac00001f07810",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Dried Fruits and Berries",
-        "id": "69492e33cfaac00001f07814",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Makhana and Seeds",
-        "id": "69492e33cfaac00001f07813",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Dryfruits Gift Boxes",
-        "id": "6a8ff3fb479ae600017590a6",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Premium dry Fruits",
-        "id": "6970b51fb9ed3d00010081ee",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      },
-      {
-        "category": "Dry Fruits and Seeds Mix",
-        "name": "Premium Range",
-        "id": "6afd52c504e0a4000149bb3e",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "munchies"
-        ]
-      }
-    ],
-    "beverages": [
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Soft Drinks",
-        "id": "6903b0c295d8230001064c75",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Juices and Fruit Drinks",
-        "id": "6903b0c295d8230001064c76",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Caffeinated Beverages",
-        "id": "6903b0c295d8230001064c77",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Hydration Drinks",
-        "id": "6a6b063ad570db00013754da",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Mango Drinks",
-        "id": "6903b0c295d8230001064c7f",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Coconut Water",
-        "id": "6903b0c295d8230001064c80",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Water and Ice Cubes",
-        "id": "6903b0c295d8230001064c7d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Soda and Mixers",
-        "id": "6903b0c295d8230001064c78",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Ice Tea & Kombucha",
-        "id": "6903b0c295d8230001064c7c",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Diet Soft Drinks",
-        "id": "6903b0c295d8230001064c7e",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Non Alcoholic Beverages",
-        "id": "6903b0c295d8230001064c7b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Chilled",
-        "id": "692eadd0910d9f000100c2c0",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Party Packs",
-        "id": "69a17c7d5011b80001ede83c",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Hydration",
-        "id": "6903b0c295d8230001064c82",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Fresh Juices",
-        "id": "6903b0c295d8230001064c81",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Instant Drink Mixes",
-        "id": "6903b0c295d8230001064c83",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Regional Favourites",
-        "id": "6903b0c295d8230001064c79",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Cold Coffee",
-        "id": "6903b0c295d8230001064c85",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Milk Based Drinks",
-        "id": "6903b0c295d8230001064c84",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Tea",
-        "id": "6903b0c295d8230001064cfa",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Instant Coffee",
-        "id": "6903b0c295d8230001064cfb",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Filter & Ground Coffee",
-        "id": "6903b0c295d8230001064cfc",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Drink Mixes",
-        "id": "6903b0c295d8230001064d01",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Green & Herbal Tea",
-        "id": "6903b0c295d8230001064cfd",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Cold Coffee",
-        "id": "6903b0c295d8230001064d00",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Regional Favourites",
-        "id": "6903b0c295d8230001064cfe",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Syrups & Mixes",
-        "id": "69b17a805011b80001ede85d",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Milkshake & Smoothie",
-        "id": "6903b0c295d8230001064d04",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Cookies and Rusks",
-        "id": "6903b0c295d8230001064d07",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Premixes",
-        "id": "6903b0c295d8230001064d06",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Adult Nutrition",
-        "id": "6903b0c295d8230001064d03",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Top Deals",
-        "id": "69662b2901da4f00010080db",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Tea, Coffee and Milk drinks",
-        "name": "Imported",
-        "id": "696e372795eb7700017f9a2b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
       }
     ]
   },
   "categoriesWithSubcategories": [
     {
       "category": "Fresh Vegetables",
-      "count": 11
+      "count": 10
     },
     {
       "category": "Fresh Fruits",
-      "count": 12
+      "count": 11
     },
     {
       "category": "Dairy, Bread and Eggs",
@@ -4538,21 +3684,12 @@
     {
       "category": "Frozen Food",
       "count": 10
-    },
-    {
-      "category": "Dry Fruits and Seeds Mix",
-      "count": 13
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "count": 19
-    },
-    {
-      "category": "Tea, Coffee and Milk drinks",
-      "count": 14
     }
   ],
   "categoriesWithoutSubcategories": [
+    "Dry Fruits and Seeds Mix",
+    "Cold Drinks and Juices",
+    "Tea, Coffee and Milk drinks",
     "Sauces and Spreads",
     "Health and Pharma",
     "Bath and Body",
@@ -4566,9 +3703,66 @@
     "Fashion",
     "Cleaners and Repellents",
     "Makeup",
-    "Sexual Wellness"
+    "Sexual Wellness",
+    "Puja Store",
+    "Pet Supplies",
+    "Sports and Fitness"
   ],
   "emptyCategoryDiagnostics": [
+    {
+      "category": "Dry Fruits and Seeds Mix",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Cold Drinks and Juices",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Tea, Coffee and Milk drinks",
+      "taxonomyType": "taxonomy 10",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
     {
       "category": "Sauces and Spreads",
       "taxonomyType": "taxonomy 10",
@@ -4806,6 +4000,60 @@
     {
       "category": "Sexual Wellness",
       "taxonomyType": "taxonomy 14",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Puja Store",
+      "taxonomyType": "IM Meatsy",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Pet Supplies",
+      "taxonomyType": "IM Meatsy",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Sports and Fitness",
+      "taxonomyType": "IM Meatsy",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
       "responseType": "object",
