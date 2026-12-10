@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T04:57:53.047Z",
+  "updatedAt": "2026-12-10T08:58:33.687Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
     "attemptedCategories": 35,
     "successfulCategories": 35,
-    "categoriesWithSubcategories": 9,
-    "categoriesWithoutSubcategories": 26,
+    "categoriesWithSubcategories": 12,
+    "categoriesWithoutSubcategories": 23,
     "failedCategories": 0,
     "discoveredCategories": 35,
-    "discoveredSubcategories": 118,
+    "discoveredSubcategories": 156,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -1218,6 +1218,348 @@
       "campaigns": [
         "treats"
       ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Milk Chocolates",
+      "id": "693d17b2c0e8870001d2d8fd",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Dark Chocolates",
+      "id": "693d17b2c0e8870001d2d8f8",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Premium",
+      "id": "693d1c2031a0de00019cd18b",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Gift Boxes",
+      "id": "693d17b2c0e8870001d2d8f9",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Top Deals",
+      "id": "6a5638416009fa0001dce712",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Shared Packs",
+      "id": "693d448b31a0de00019cd18c",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Wafers",
+      "id": "693d82725485ff0001d3ec20",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Kunafa Chocolate",
+      "id": "69c2674fb2f6170001b1dd3e",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Gourmet collection",
+      "id": "693d17b2c0e8870001d2d8fa",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Candies & More",
+      "id": "693d17b2c0e8870001d2d8f7",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Chocolates",
+      "name": "Gums & Mint",
+      "id": "693d17b2c0e8870001d2d8fb",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Plum cakes",
+      "id": "6b127e83500937000115430f",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Flavoured Cakes",
+      "id": "6b127e835009370001154310",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Icecream Cakes",
+      "id": "6b1281b4f28c450001730eeb",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Kaju Katli & Barfi",
+      "id": "693f772b01a77200013e2a09",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Pedhas",
+      "id": "693f772b01a77200013e2a12",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Baking Needs",
+      "id": "6b1281b4f28c450001730eec",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Cakes and Pies",
+      "id": "693f772b01a77200013e2a0e",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Ladoos",
+      "id": "693f772b01a77200013e2a11",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Cream Biscuits",
+      "id": "69eb43c5a51c5400018ac258",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Gulab Jamun",
+      "id": "693f772b01a77200013e2a0c",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Chocofills",
+      "id": "69eb43c5a51c5400018ac259",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Mysore Pak",
+      "id": "693f772b01a77200013e2a10",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Dry Fruit Sweets",
+      "id": "693f772b01a77200013e2a0a",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Rasgulla",
+      "id": "693f772b01a77200013e2a0b",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Chikki",
+      "id": "693fab2c01a77200013e2a13",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Rasmalai",
+      "id": "693fab2c01a77200013e2a14",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Dessert Mixes",
+      "id": "693f772b01a77200013e2a0d",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Top Deals",
+      "id": "6a5638416009fa0001dce713",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Sweet Corner",
+      "name": "Gulkand & Paan",
+      "id": "693fab2c01a77200013e2a15",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Cat Food",
+      "id": "6903b179fe6d7500013a0d82",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Dog Food",
+      "id": "6903b179fe6d7500013a0d83",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Pet Treats",
+      "id": "6903b179fe6d7500013a0d84",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Cat Litter",
+      "id": "6903b179fe6d7500013a0d85",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Premium range",
+      "id": "6ac8db6daa276200012dadb9",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Pet Accessories & Toys",
+      "id": "6903b179fe6d7500013a0d87",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Pet Grooming and Supplements",
+      "id": "6903b179fe6d7500013a0d88",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Newly Added",
+      "id": "6903b179fe6d7500013a0d86",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
     }
   ],
   "campaigns": {
@@ -2287,6 +2629,350 @@
         "campaigns": [
           "treats"
         ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Milk Chocolates",
+        "id": "693d17b2c0e8870001d2d8fd",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Dark Chocolates",
+        "id": "693d17b2c0e8870001d2d8f8",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Premium",
+        "id": "693d1c2031a0de00019cd18b",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Gift Boxes",
+        "id": "693d17b2c0e8870001d2d8f9",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Top Deals",
+        "id": "6a5638416009fa0001dce712",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Shared Packs",
+        "id": "693d448b31a0de00019cd18c",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Wafers",
+        "id": "693d82725485ff0001d3ec20",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Kunafa Chocolate",
+        "id": "69c2674fb2f6170001b1dd3e",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Gourmet collection",
+        "id": "693d17b2c0e8870001d2d8fa",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Candies & More",
+        "id": "693d17b2c0e8870001d2d8f7",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Chocolates",
+        "name": "Gums & Mint",
+        "id": "693d17b2c0e8870001d2d8fb",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Plum cakes",
+        "id": "6b127e83500937000115430f",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Flavoured Cakes",
+        "id": "6b127e835009370001154310",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Icecream Cakes",
+        "id": "6b1281b4f28c450001730eeb",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Kaju Katli & Barfi",
+        "id": "693f772b01a77200013e2a09",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Pedhas",
+        "id": "693f772b01a77200013e2a12",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Baking Needs",
+        "id": "6b1281b4f28c450001730eec",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Cakes and Pies",
+        "id": "693f772b01a77200013e2a0e",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Ladoos",
+        "id": "693f772b01a77200013e2a11",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Cream Biscuits",
+        "id": "69eb43c5a51c5400018ac258",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Gulab Jamun",
+        "id": "693f772b01a77200013e2a0c",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Chocofills",
+        "id": "69eb43c5a51c5400018ac259",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Mysore Pak",
+        "id": "693f772b01a77200013e2a10",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Dry Fruit Sweets",
+        "id": "693f772b01a77200013e2a0a",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Rasgulla",
+        "id": "693f772b01a77200013e2a0b",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Chikki",
+        "id": "693fab2c01a77200013e2a13",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Rasmalai",
+        "id": "693fab2c01a77200013e2a14",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Dessert Mixes",
+        "id": "693f772b01a77200013e2a0d",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Top Deals",
+        "id": "6a5638416009fa0001dce713",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Sweet Corner",
+        "name": "Gulkand & Paan",
+        "id": "693fab2c01a77200013e2a15",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      }
+    ],
+    "discovered": [
+      {
+        "category": "Pet Supplies",
+        "name": "Cat Food",
+        "id": "6903b179fe6d7500013a0d82",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Dog Food",
+        "id": "6903b179fe6d7500013a0d83",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Pet Treats",
+        "id": "6903b179fe6d7500013a0d84",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Cat Litter",
+        "id": "6903b179fe6d7500013a0d85",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Premium range",
+        "id": "6ac8db6daa276200012dadb9",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Pet Accessories & Toys",
+        "id": "6903b179fe6d7500013a0d87",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Pet Grooming and Supplements",
+        "id": "6903b179fe6d7500013a0d88",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Newly Added",
+        "id": "6903b179fe6d7500013a0d86",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
       }
     ]
   },
@@ -2326,11 +3012,21 @@
     {
       "category": "Ice Creams and Frozen Desserts",
       "count": 15
+    },
+    {
+      "category": "Chocolates",
+      "count": 11
+    },
+    {
+      "category": "Sweet Corner",
+      "count": 19
+    },
+    {
+      "category": "Pet Supplies",
+      "count": 8
     }
   ],
   "categoriesWithoutSubcategories": [
-    "Chocolates",
-    "Sweet Corner",
     "Biscuits and Cakes",
     "Chips and Namkeens",
     "Noodles, Pasta, Vermicelli",
@@ -2353,46 +3049,9 @@
     "Makeup",
     "Sexual Wellness",
     "Puja Store",
-    "Pet Supplies",
     "Sports and Fitness"
   ],
   "emptyCategoryDiagnostics": [
-    {
-      "category": "Chocolates",
-      "taxonomyType": "taxonomy 10",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Sweet Corner",
-      "taxonomyType": "taxonomy 10",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
     {
       "category": "Biscuits and Cakes",
       "taxonomyType": "taxonomy 10",
@@ -2773,24 +3432,6 @@
     },
     {
       "category": "Puja Store",
-      "taxonomyType": "IM Meatsy",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Pet Supplies",
       "taxonomyType": "IM Meatsy",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
