@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T08:50:30.363Z",
+  "updatedAt": "2026-12-14T09:03:39.214Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
-    "attemptedCategories": 35,
-    "successfulCategories": 35,
-    "categoriesWithSubcategories": 16,
-    "categoriesWithoutSubcategories": 19,
+    "attemptedCategories": 32,
+    "successfulCategories": 32,
+    "categoriesWithSubcategories": 22,
+    "categoriesWithoutSubcategories": 10,
     "failedCategories": 0,
-    "discoveredCategories": 35,
-    "discoveredSubcategories": 214,
+    "discoveredCategories": 32,
+    "discoveredSubcategories": 300,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -142,21 +142,324 @@
     {
       "name": "Sexual Wellness",
       "taxonomyType": "taxonomy 14"
-    },
-    {
-      "name": "Puja Store",
-      "taxonomyType": "IM Meatsy"
-    },
-    {
-      "name": "Pet Supplies",
-      "taxonomyType": "IM Meatsy"
-    },
-    {
-      "name": "Sports and Fitness",
-      "taxonomyType": "IM Meatsy"
     }
   ],
   "subcategories": [
+    {
+      "category": "Fresh Vegetables",
+      "name": "Fresh Vegetables",
+      "id": "6822eeeded32000001e25aa2",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Leafy and Seasonings",
+      "id": "6822eeeded32000001e25aa3",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Exotic Vegetables",
+      "id": "6822eeeded32000001e25aa4",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Certified Organics",
+      "id": "6822eeeded32000001e25aa8",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Premium Produce",
+      "id": "6a950ffd114a1800015f6042",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Pooja & Festive",
+      "id": "6822eeeded32000001e25aa7",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Frozen Vegetables",
+      "id": "68243edc0c0f930001b2188d",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Bouquet & Plants",
+      "id": "6822eeeded32000001e25aaa",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Cuts and sprouts",
+      "id": "6822eeeded32000001e25aa6",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Fresh Fruits",
+      "id": "6822eeeded32000001e25aad",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Fresh Fruits",
+      "id": "6822eeeded32000001e25aaf",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Seasonal Fruits",
+      "id": "6822eeeded32000001e25ab0",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Premium Produce",
+      "id": "6a950ffd114a1800015f6043",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Exotic Fruits",
+      "id": "6822eeeded32000001e25ab1",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Cut Fruits and Juices",
+      "id": "6822eeeded32000001e25ab2",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Pooja & Festive",
+      "id": "6822eeeded32000001e25ab3",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Certified Organics",
+      "id": "6822eeeded32000001e25ab6",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Frozen Fruits",
+      "id": "68b689ee4dd82b0001d869d1",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Fresh Vegetables",
+      "id": "6822eeeded32000001e25ab8",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Bouquet & Plants",
+      "id": "6822eeeded32000001e25ab4",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Cuts and sprouts",
+      "id": "6822eeeded32000001e25aba",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Top Deals",
+      "id": "6966028b4f11730001f480a2",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Milk",
+      "id": "6822eeeded32000001e25abe",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Bread and Buns",
+      "id": "6822eeeded32000001e25abd",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Paneer and Tofu",
+      "id": "6822eeeded32000001e25ac2",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Cheese",
+      "id": "6822eeeded32000001e25ac3",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Eggs",
+      "id": "6822eeeded32000001e25abf",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Curd and Yogurts",
+      "id": "6822eeeded32000001e25ac0",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Butter",
+      "id": "6822eeeded32000001e25ac4",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Batters and Chutneys",
+      "id": "6822eeeded32000001e25ac5",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Lassi and Buttermilk",
+      "id": "6822eeeded32000001e25ac8",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Indian Breads",
+      "id": "6822eeeded32000001e25ac6",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Cream and Condensed Milk",
+      "id": "6970b6e9b6373a00010b3a9e",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Dairy Alternatives",
+      "id": "6822eeeded32000001e25ac7",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Milkshakes and More",
+      "id": "6822eeeded32000001e25ac9",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
     {
       "category": "Meat and Seafood",
       "name": "Fresh Chicken",
@@ -1194,6 +1497,15 @@
     },
     {
       "category": "Biscuits and Cakes",
+      "name": "Gift Boxes",
+      "id": "693c23bd4df316000117b888",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "treats"
+      ]
+    },
+    {
+      "category": "Biscuits and Cakes",
       "name": "Cookies",
       "id": "693c23bd4df316000117b884",
       "taxonomyType": "taxonomy 10",
@@ -1214,15 +1526,6 @@
       "category": "Biscuits and Cakes",
       "name": "Regular & Glucose",
       "id": "6ab22eea5aa7b80001720e62",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "treats"
-      ]
-    },
-    {
-      "category": "Biscuits and Cakes",
-      "name": "Gift Boxes",
-      "id": "693c23bd4df316000117b888",
       "taxonomyType": "taxonomy 10",
       "campaigns": [
         "treats"
@@ -1985,6 +2288,96 @@
       ]
     },
     {
+      "category": "Sauces and Spreads",
+      "name": "Chocolate Spreads",
+      "id": "6903b0c295d8230001064ced",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
+      "category": "Sauces and Spreads",
+      "name": "Tomato Ketchup",
+      "id": "6903b0c295d8230001064cf0",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
+      "category": "Sauces and Spreads",
+      "name": "Peanut Butters",
+      "id": "6903b0c295d8230001064cec",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
+      "category": "Sauces and Spreads",
+      "name": "Jams",
+      "id": "6903b0c295d8230001064cf7",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
+      "category": "Sauces and Spreads",
+      "name": "Mayo & Spreads",
+      "id": "6903b0c295d8230001064cef",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
+      "category": "Sauces and Spreads",
+      "name": "Dips & Dressing",
+      "id": "6903b0c295d8230001064cf6",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
+      "category": "Sauces and Spreads",
+      "name": "Cooking Sauces",
+      "id": "6903b0c295d8230001064cf4",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
+      "category": "Sauces and Spreads",
+      "name": "Asian Sauces",
+      "id": "6903b0c295d8230001064cf3",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
+      "category": "Sauces and Spreads",
+      "name": "Honey and Cider Vineger",
+      "id": "6903b0c295d8230001064cee",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
+      "category": "Sauces and Spreads",
+      "name": "Regional Favourites",
+      "id": "6903b0c295d8230001064cf1",
+      "taxonomyType": "taxonomy 10",
+      "campaigns": [
+        "beverages"
+      ]
+    },
+    {
       "category": "Health and Pharma",
       "name": "Immunity & Energy Boosters",
       "id": "6a57570521b41f0001ef459c",
@@ -2082,10 +2475,710 @@
       "campaigns": [
         "beverages"
       ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Moisturizing Creams",
+      "id": "6aabb3142c4bff0001cd84cd",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Soaps",
+      "id": "6903b10bd2c61b000112ba93",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Shower gel",
+      "id": "6903b10bd2c61b000112baa4",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Body Lotion & Oils",
+      "id": "6903b10bd2c61b000112ba9b",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Shampoo",
+      "id": "6903b10bd2c61b000112ba96",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Oral Care",
+      "id": "6aba135aa6fa090001aaa4dd",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Conditioner",
+      "id": "6903b10bd2c61b000112ba97",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Face Care",
+      "id": "6903b10bd2c61b000112ba95",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Sunscreen",
+      "id": "6aabb3142c4bff0001cd84cc",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Hand wash",
+      "id": "6aba135aa6fa090001aaa4de",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Fragrance & Talc",
+      "id": "6903b10bd2c61b000112ba9c",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Value Pack",
+      "id": "6aa954d1114a1800015f6063",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Mens Perfume",
+      "id": "6903b10bd2c61b000112ba9e",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Womens Perfume",
+      "id": "6903b10bd2c61b000112baa7",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Shaving brush and Kit",
+      "id": "6903b10bd2c61b000112baa2",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Shaving Foam and Cartridges",
+      "id": "6903b10bd2c61b000112baa3",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Bath Accessories",
+      "id": "6903b10bd2c61b000112ba98",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Bath & Beauty gifts",
+      "id": "6903b10bd2c61b000112ba9a",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Men Trimmers & Razors",
+      "id": "6903b10bd2c61b000112baa9",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Womens Deos",
+      "id": "6903b10bd2c61b000112baa6",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Mens Deos",
+      "id": "6903b10bd2c61b000112ba9d",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Women Trimmers & Razors",
+      "id": "6903b10bd2c61b000112baa8",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Multi groomers",
+      "id": "6903b10bd2c61b000112ba9f",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "After Shave",
+      "id": "6903b10bd2c61b000112ba99",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Bath and Body",
+      "name": "Women Hair Removal cream",
+      "id": "6903b10bd2c61b000112baa5",
+      "taxonomyType": "taxonomy 14",
+      "campaigns": [
+        "personalCare"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Earphones & headsets",
+      "id": "6903b179fe6d7500013a0d61",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Mobiles",
+      "id": "6903b179fe6d7500013a0d67",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Kitchen Appliances",
+      "id": "6903b179fe6d7500013a0d64",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Speakers & Soundbars",
+      "id": "6903b179fe6d7500013a0d6b",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Laptops, Tablets and Monitors",
+      "id": "6903b179fe6d7500013a0d65",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Personal Care Appliances",
+      "id": "69b7c133958236000180ec1d",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Home Appliances",
+      "id": "6903b179fe6d7500013a0d63",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Powerbanks Chargers Cables",
+      "id": "6903b179fe6d7500013a0d68",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Smartwatches",
+      "id": "6903b179fe6d7500013a0d6a",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Health Care Appliances",
+      "id": "6903b179fe6d7500013a0d62",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Lights & Bulbs",
+      "id": "6903b179fe6d7500013a0d66",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Smart & Streaming Devices",
+      "id": "6903b179fe6d7500013a0d69",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Batteries & Extensions",
+      "id": "6903b179fe6d7500013a0d5f",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Computer Accessories",
+      "id": "6903b179fe6d7500013a0d60",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Top Deals",
+      "id": "69706f26a176a40001054616",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
+      "name": "Electric Kettles",
+      "id": "6903b179fe6d7500013a0d5c",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
     }
   ],
   "campaigns": {
     "fresh": [
+      {
+        "category": "Fresh Vegetables",
+        "name": "Fresh Vegetables",
+        "id": "6822eeeded32000001e25aa2",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Leafy and Seasonings",
+        "id": "6822eeeded32000001e25aa3",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Exotic Vegetables",
+        "id": "6822eeeded32000001e25aa4",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Certified Organics",
+        "id": "6822eeeded32000001e25aa8",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Premium Produce",
+        "id": "6a950ffd114a1800015f6042",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Pooja & Festive",
+        "id": "6822eeeded32000001e25aa7",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Frozen Vegetables",
+        "id": "68243edc0c0f930001b2188d",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Bouquet & Plants",
+        "id": "6822eeeded32000001e25aaa",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Cuts and sprouts",
+        "id": "6822eeeded32000001e25aa6",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Fresh Fruits",
+        "id": "6822eeeded32000001e25aad",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Fresh Fruits",
+        "id": "6822eeeded32000001e25aaf",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Seasonal Fruits",
+        "id": "6822eeeded32000001e25ab0",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Premium Produce",
+        "id": "6a950ffd114a1800015f6043",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Exotic Fruits",
+        "id": "6822eeeded32000001e25ab1",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Cut Fruits and Juices",
+        "id": "6822eeeded32000001e25ab2",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Pooja & Festive",
+        "id": "6822eeeded32000001e25ab3",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Certified Organics",
+        "id": "6822eeeded32000001e25ab6",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Frozen Fruits",
+        "id": "68b689ee4dd82b0001d869d1",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Fresh Vegetables",
+        "id": "6822eeeded32000001e25ab8",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Bouquet & Plants",
+        "id": "6822eeeded32000001e25ab4",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Cuts and sprouts",
+        "id": "6822eeeded32000001e25aba",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Top Deals",
+        "id": "6966028b4f11730001f480a2",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Milk",
+        "id": "6822eeeded32000001e25abe",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Bread and Buns",
+        "id": "6822eeeded32000001e25abd",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Paneer and Tofu",
+        "id": "6822eeeded32000001e25ac2",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Cheese",
+        "id": "6822eeeded32000001e25ac3",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Eggs",
+        "id": "6822eeeded32000001e25abf",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Curd and Yogurts",
+        "id": "6822eeeded32000001e25ac0",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Butter",
+        "id": "6822eeeded32000001e25ac4",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Batters and Chutneys",
+        "id": "6822eeeded32000001e25ac5",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Lassi and Buttermilk",
+        "id": "6822eeeded32000001e25ac8",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Indian Breads",
+        "id": "6822eeeded32000001e25ac6",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Cream and Condensed Milk",
+        "id": "6970b6e9b6373a00010b3a9e",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Dairy Alternatives",
+        "id": "6822eeeded32000001e25ac7",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Milkshakes and More",
+        "id": "6822eeeded32000001e25ac9",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
       {
         "category": "Meat and Seafood",
         "name": "Fresh Chicken",
@@ -3127,6 +4220,15 @@
       },
       {
         "category": "Biscuits and Cakes",
+        "name": "Gift Boxes",
+        "id": "693c23bd4df316000117b888",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "treats"
+        ]
+      },
+      {
+        "category": "Biscuits and Cakes",
         "name": "Cookies",
         "id": "693c23bd4df316000117b884",
         "taxonomyType": "taxonomy 10",
@@ -3147,15 +4249,6 @@
         "category": "Biscuits and Cakes",
         "name": "Regular & Glucose",
         "id": "6ab22eea5aa7b80001720e62",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "treats"
-        ]
-      },
-      {
-        "category": "Biscuits and Cakes",
-        "name": "Gift Boxes",
-        "id": "693c23bd4df316000117b888",
         "taxonomyType": "taxonomy 10",
         "campaigns": [
           "treats"
@@ -3922,6 +5015,96 @@
         ]
       },
       {
+        "category": "Sauces and Spreads",
+        "name": "Chocolate Spreads",
+        "id": "6903b0c295d8230001064ced",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
+        "category": "Sauces and Spreads",
+        "name": "Tomato Ketchup",
+        "id": "6903b0c295d8230001064cf0",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
+        "category": "Sauces and Spreads",
+        "name": "Peanut Butters",
+        "id": "6903b0c295d8230001064cec",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
+        "category": "Sauces and Spreads",
+        "name": "Jams",
+        "id": "6903b0c295d8230001064cf7",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
+        "category": "Sauces and Spreads",
+        "name": "Mayo & Spreads",
+        "id": "6903b0c295d8230001064cef",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
+        "category": "Sauces and Spreads",
+        "name": "Dips & Dressing",
+        "id": "6903b0c295d8230001064cf6",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
+        "category": "Sauces and Spreads",
+        "name": "Cooking Sauces",
+        "id": "6903b0c295d8230001064cf4",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
+        "category": "Sauces and Spreads",
+        "name": "Asian Sauces",
+        "id": "6903b0c295d8230001064cf3",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
+        "category": "Sauces and Spreads",
+        "name": "Honey and Cider Vineger",
+        "id": "6903b0c295d8230001064cee",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
+        "category": "Sauces and Spreads",
+        "name": "Regional Favourites",
+        "id": "6903b0c295d8230001064cf1",
+        "taxonomyType": "taxonomy 10",
+        "campaigns": [
+          "beverages"
+        ]
+      },
+      {
         "category": "Health and Pharma",
         "name": "Immunity & Energy Boosters",
         "id": "6a57570521b41f0001ef459c",
@@ -4020,9 +5203,572 @@
           "beverages"
         ]
       }
+    ],
+    "personalCare": [
+      {
+        "category": "Bath and Body",
+        "name": "Moisturizing Creams",
+        "id": "6aabb3142c4bff0001cd84cd",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Soaps",
+        "id": "6903b10bd2c61b000112ba93",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Shower gel",
+        "id": "6903b10bd2c61b000112baa4",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Body Lotion & Oils",
+        "id": "6903b10bd2c61b000112ba9b",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Shampoo",
+        "id": "6903b10bd2c61b000112ba96",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Oral Care",
+        "id": "6aba135aa6fa090001aaa4dd",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Conditioner",
+        "id": "6903b10bd2c61b000112ba97",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Face Care",
+        "id": "6903b10bd2c61b000112ba95",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Sunscreen",
+        "id": "6aabb3142c4bff0001cd84cc",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Hand wash",
+        "id": "6aba135aa6fa090001aaa4de",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Fragrance & Talc",
+        "id": "6903b10bd2c61b000112ba9c",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Value Pack",
+        "id": "6aa954d1114a1800015f6063",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Mens Perfume",
+        "id": "6903b10bd2c61b000112ba9e",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Womens Perfume",
+        "id": "6903b10bd2c61b000112baa7",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Shaving brush and Kit",
+        "id": "6903b10bd2c61b000112baa2",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Shaving Foam and Cartridges",
+        "id": "6903b10bd2c61b000112baa3",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Bath Accessories",
+        "id": "6903b10bd2c61b000112ba98",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Bath & Beauty gifts",
+        "id": "6903b10bd2c61b000112ba9a",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Men Trimmers & Razors",
+        "id": "6903b10bd2c61b000112baa9",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Womens Deos",
+        "id": "6903b10bd2c61b000112baa6",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Mens Deos",
+        "id": "6903b10bd2c61b000112ba9d",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Women Trimmers & Razors",
+        "id": "6903b10bd2c61b000112baa8",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Multi groomers",
+        "id": "6903b10bd2c61b000112ba9f",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "After Shave",
+        "id": "6903b10bd2c61b000112ba99",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      },
+      {
+        "category": "Bath and Body",
+        "name": "Women Hair Removal cream",
+        "id": "6903b10bd2c61b000112baa5",
+        "taxonomyType": "taxonomy 14",
+        "campaigns": [
+          "personalCare"
+        ]
+      }
+    ],
+    "lifestyle": [
+      {
+        "category": "Electronics and Appliances",
+        "name": "Earphones & headsets",
+        "id": "6903b179fe6d7500013a0d61",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Mobiles",
+        "id": "6903b179fe6d7500013a0d67",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Kitchen Appliances",
+        "id": "6903b179fe6d7500013a0d64",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Speakers & Soundbars",
+        "id": "6903b179fe6d7500013a0d6b",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Laptops, Tablets and Monitors",
+        "id": "6903b179fe6d7500013a0d65",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Personal Care Appliances",
+        "id": "69b7c133958236000180ec1d",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Home Appliances",
+        "id": "6903b179fe6d7500013a0d63",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Powerbanks Chargers Cables",
+        "id": "6903b179fe6d7500013a0d68",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Smartwatches",
+        "id": "6903b179fe6d7500013a0d6a",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Health Care Appliances",
+        "id": "6903b179fe6d7500013a0d62",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Lights & Bulbs",
+        "id": "6903b179fe6d7500013a0d66",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Smart & Streaming Devices",
+        "id": "6903b179fe6d7500013a0d69",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Batteries & Extensions",
+        "id": "6903b179fe6d7500013a0d5f",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Computer Accessories",
+        "id": "6903b179fe6d7500013a0d60",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Top Deals",
+        "id": "69706f26a176a40001054616",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Electric Kettles",
+        "id": "6903b179fe6d7500013a0d5c",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      }
+    ],
+    "household": [
+      {
+        "category": "Electronics and Appliances",
+        "name": "Earphones & headsets",
+        "id": "6903b179fe6d7500013a0d61",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Mobiles",
+        "id": "6903b179fe6d7500013a0d67",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Kitchen Appliances",
+        "id": "6903b179fe6d7500013a0d64",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Speakers & Soundbars",
+        "id": "6903b179fe6d7500013a0d6b",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Laptops, Tablets and Monitors",
+        "id": "6903b179fe6d7500013a0d65",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Personal Care Appliances",
+        "id": "69b7c133958236000180ec1d",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Home Appliances",
+        "id": "6903b179fe6d7500013a0d63",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Powerbanks Chargers Cables",
+        "id": "6903b179fe6d7500013a0d68",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Smartwatches",
+        "id": "6903b179fe6d7500013a0d6a",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Health Care Appliances",
+        "id": "6903b179fe6d7500013a0d62",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Lights & Bulbs",
+        "id": "6903b179fe6d7500013a0d66",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Smart & Streaming Devices",
+        "id": "6903b179fe6d7500013a0d69",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Batteries & Extensions",
+        "id": "6903b179fe6d7500013a0d5f",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Computer Accessories",
+        "id": "6903b179fe6d7500013a0d60",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Top Deals",
+        "id": "69706f26a176a40001054616",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
+        "name": "Electric Kettles",
+        "id": "6903b179fe6d7500013a0d5c",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      }
     ]
   },
   "categoriesWithSubcategories": [
+    {
+      "category": "Fresh Vegetables",
+      "count": 10
+    },
+    {
+      "category": "Fresh Fruits",
+      "count": 11
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "count": 14
+    },
     {
       "category": "Meat and Seafood",
       "count": 8
@@ -4084,122 +5830,35 @@
       "count": 14
     },
     {
+      "category": "Sauces and Spreads",
+      "count": 10
+    },
+    {
       "category": "Health and Pharma",
       "count": 11
+    },
+    {
+      "category": "Bath and Body",
+      "count": 25
+    },
+    {
+      "category": "Electronics and Appliances",
+      "count": 16
     }
   ],
   "categoriesWithoutSubcategories": [
-    "Fresh Vegetables",
-    "Fresh Fruits",
-    "Dairy, Bread and Eggs",
-    "Sauces and Spreads",
-    "Bath and Body",
     "Hair Care",
     "Skincare",
     "Feminine Hygiene",
     "Baby Care",
     "Home and Kitchen",
-    "Electronics and Appliances",
     "Toys and Stationery",
     "Fashion",
     "Cleaners and Repellents",
     "Makeup",
-    "Sexual Wellness",
-    "Puja Store",
-    "Pet Supplies",
-    "Sports and Fitness"
+    "Sexual Wellness"
   ],
   "emptyCategoryDiagnostics": [
-    {
-      "category": "Fresh Vegetables",
-      "taxonomyType": "Speciality taxonomy 1",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Fresh Fruits",
-      "taxonomyType": "Speciality taxonomy 1",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Dairy, Bread and Eggs",
-      "taxonomyType": "Speciality taxonomy 1",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Sauces and Spreads",
-      "taxonomyType": "taxonomy 10",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Bath and Body",
-      "taxonomyType": "taxonomy 14",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
     {
       "category": "Hair Care",
       "taxonomyType": "taxonomy 14",
@@ -4291,24 +5950,6 @@
       }
     },
     {
-      "category": "Electronics and Appliances",
-      "taxonomyType": "IM Meatsy",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
       "category": "Toys and Stationery",
       "taxonomyType": "IM Meatsy",
       "httpStatus": 200,
@@ -4383,60 +6024,6 @@
     {
       "category": "Sexual Wellness",
       "taxonomyType": "taxonomy 14",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Puja Store",
-      "taxonomyType": "IM Meatsy",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Pet Supplies",
-      "taxonomyType": "IM Meatsy",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Sports and Fitness",
-      "taxonomyType": "IM Meatsy",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
       "responseType": "object",
