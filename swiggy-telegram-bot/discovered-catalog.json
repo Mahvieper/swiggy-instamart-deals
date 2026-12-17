@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T01:30:38.459Z",
+  "updatedAt": "2026-12-17T23:44:34.105Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
     "attemptedCategories": 35,
     "successfulCategories": 35,
-    "categoriesWithSubcategories": 35,
-    "categoriesWithoutSubcategories": 0,
+    "categoriesWithSubcategories": 32,
+    "categoriesWithoutSubcategories": 3,
     "failedCategories": 0,
     "discoveredCategories": 35,
-    "discoveredSubcategories": 478,
+    "discoveredSubcategories": 442,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -470,339 +470,6 @@
       "taxonomyType": "Speciality taxonomy 1",
       "campaigns": [
         "fresh"
-      ]
-    },
-    {
-      "category": "Meat and Seafood",
-      "name": "Fresh Chicken",
-      "id": "6822eeeded32000001e25b3d",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Meat and Seafood",
-      "name": "Fresh Seafood",
-      "id": "6822eeeded32000001e25b3e",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Meat and Seafood",
-      "name": "Fresh Mutton",
-      "id": "6822eeeded32000001e25b3f",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Meat and Seafood",
-      "name": "Ready to Cook",
-      "id": "692951068ff2590001fe7c7a",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Meat and Seafood",
-      "name": "Eggs",
-      "id": "6822eeeded32000001e25b44",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Meat and Seafood",
-      "name": "Meat Combos",
-      "id": "6948edde195bc000019a3b03",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Meat and Seafood",
-      "name": "Frozen Food",
-      "id": "6822eeeded32000001e25b42",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Meat and Seafood",
-      "name": "Plant Based Meat",
-      "id": "6822eeeded32000001e25b49",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Atta",
-      "id": "6903b01ed2c61b000112ba2c",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Rice",
-      "id": "6903b01ed2c61b000112ba2d",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Great Saving packs",
-      "id": "6afd485de3eeaf000184ebbd",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Toor, Moong and Urad",
-      "id": "6903b01ed2c61b000112ba31",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "High Protein Atta",
-      "id": "6a105aa35f9ab700014de9e2",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Top Deals",
-      "id": "6a225b6a3c3eb20001d0f54f",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Basmati Rice",
-      "id": "6903b01ed2c61b000112ba2b",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Besan, Sooji and Maida",
-      "id": "6903b01ed2c61b000112ba2e",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Rajma, Chola and Others",
-      "id": "6903b01ed2c61b000112ba32",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Poha & Puffed Rice",
-      "id": "6903b01ed2c61b000112ba33",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Premium Brands",
-      "id": "6903b01ed2c61b000112ba2f",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Soya Chunk & Badi",
-      "id": "6903b01ed2c61b000112ba37",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Other Flours",
-      "id": "6903b01ed2c61b000112ba36",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Millets & Daliya",
-      "id": "6903b01ed2c61b000112ba35",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Ready to Cook Flour Mix",
-      "id": "6903b01ed2c61b000112ba34",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "Premium Range",
-      "id": "6afd4c751b24cf0001a32790",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Sunflower & Other Oils",
-      "id": "69394956ed899c0001b1aed8",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Mustard Oils",
-      "id": "69392fc99bd17b000135e3bd",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Great Saving packs",
-      "id": "6afd485de3eeaf000184ebbf",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Cold Pressed",
-      "id": "6a105aa35f9ab700014de9e4",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Ghee",
-      "id": "69392fc99bd17b000135e3bb",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Top Deals",
-      "id": "6a225b6a3c3eb20001d0f551",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Soyabean Oils",
-      "id": "69394956ed899c0001b1aed7",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Rice Bran Oils",
-      "id": "69394956ed899c0001b1aed6",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Sunflower Oils",
-      "id": "69394956ed899c0001b1aed9",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Blended Oils",
-      "id": "69392fc99bd17b000135e3b9",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Cold-pressed Oils",
-      "id": "69392fc99bd17b000135e3ba",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Olive Oils",
-      "id": "69394956ed899c0001b1aed4",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Oils and Ghee",
-      "name": "Premium Brands",
-      "id": "69394956ed899c0001b1aed5",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
       ]
     },
     {
@@ -3422,6 +3089,16 @@
     },
     {
       "category": "Electronics and Appliances",
+      "name": "Smart & Streaming Devices",
+      "id": "6903b179fe6d7500013a0d69",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "lifestyle",
+        "household"
+      ]
+    },
+    {
+      "category": "Electronics and Appliances",
       "name": "Batteries & Extensions",
       "id": "6903b179fe6d7500013a0d5f",
       "taxonomyType": "IM Meatsy",
@@ -4872,342 +4549,9 @@
         "campaigns": [
           "fresh"
         ]
-      },
-      {
-        "category": "Meat and Seafood",
-        "name": "Fresh Chicken",
-        "id": "6822eeeded32000001e25b3d",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Meat and Seafood",
-        "name": "Fresh Seafood",
-        "id": "6822eeeded32000001e25b3e",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Meat and Seafood",
-        "name": "Fresh Mutton",
-        "id": "6822eeeded32000001e25b3f",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Meat and Seafood",
-        "name": "Ready to Cook",
-        "id": "692951068ff2590001fe7c7a",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Meat and Seafood",
-        "name": "Eggs",
-        "id": "6822eeeded32000001e25b44",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Meat and Seafood",
-        "name": "Meat Combos",
-        "id": "6948edde195bc000019a3b03",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Meat and Seafood",
-        "name": "Frozen Food",
-        "id": "6822eeeded32000001e25b42",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Meat and Seafood",
-        "name": "Plant Based Meat",
-        "id": "6822eeeded32000001e25b49",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
       }
     ],
     "grocery": [
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Atta",
-        "id": "6903b01ed2c61b000112ba2c",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Rice",
-        "id": "6903b01ed2c61b000112ba2d",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Great Saving packs",
-        "id": "6afd485de3eeaf000184ebbd",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Toor, Moong and Urad",
-        "id": "6903b01ed2c61b000112ba31",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "High Protein Atta",
-        "id": "6a105aa35f9ab700014de9e2",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Top Deals",
-        "id": "6a225b6a3c3eb20001d0f54f",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Basmati Rice",
-        "id": "6903b01ed2c61b000112ba2b",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Besan, Sooji and Maida",
-        "id": "6903b01ed2c61b000112ba2e",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Rajma, Chola and Others",
-        "id": "6903b01ed2c61b000112ba32",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Poha & Puffed Rice",
-        "id": "6903b01ed2c61b000112ba33",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Premium Brands",
-        "id": "6903b01ed2c61b000112ba2f",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Soya Chunk & Badi",
-        "id": "6903b01ed2c61b000112ba37",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Other Flours",
-        "id": "6903b01ed2c61b000112ba36",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Millets & Daliya",
-        "id": "6903b01ed2c61b000112ba35",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Ready to Cook Flour Mix",
-        "id": "6903b01ed2c61b000112ba34",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "Premium Range",
-        "id": "6afd4c751b24cf0001a32790",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Sunflower & Other Oils",
-        "id": "69394956ed899c0001b1aed8",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Mustard Oils",
-        "id": "69392fc99bd17b000135e3bd",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Great Saving packs",
-        "id": "6afd485de3eeaf000184ebbf",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Cold Pressed",
-        "id": "6a105aa35f9ab700014de9e4",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Ghee",
-        "id": "69392fc99bd17b000135e3bb",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Top Deals",
-        "id": "6a225b6a3c3eb20001d0f551",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Soyabean Oils",
-        "id": "69394956ed899c0001b1aed7",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Rice Bran Oils",
-        "id": "69394956ed899c0001b1aed6",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Sunflower Oils",
-        "id": "69394956ed899c0001b1aed9",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Blended Oils",
-        "id": "69392fc99bd17b000135e3b9",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Cold-pressed Oils",
-        "id": "69392fc99bd17b000135e3ba",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Olive Oils",
-        "id": "69394956ed899c0001b1aed4",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Oils and Ghee",
-        "name": "Premium Brands",
-        "id": "69394956ed899c0001b1aed5",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
       {
         "category": "Masalas",
         "name": "Powdered Spices",
@@ -7844,6 +7188,16 @@
       },
       {
         "category": "Electronics and Appliances",
+        "name": "Smart & Streaming Devices",
+        "id": "6903b179fe6d7500013a0d69",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
         "name": "Batteries & Extensions",
         "id": "6903b179fe6d7500013a0d5f",
         "taxonomyType": "IM Meatsy",
@@ -9327,6 +8681,16 @@
       },
       {
         "category": "Electronics and Appliances",
+        "name": "Smart & Streaming Devices",
+        "id": "6903b179fe6d7500013a0d69",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "lifestyle",
+          "household"
+        ]
+      },
+      {
+        "category": "Electronics and Appliances",
         "name": "Batteries & Extensions",
         "id": "6903b179fe6d7500013a0d5f",
         "taxonomyType": "IM Meatsy",
@@ -9950,18 +9314,6 @@
       "count": 14
     },
     {
-      "category": "Meat and Seafood",
-      "count": 8
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "count": 16
-    },
-    {
-      "category": "Oils and Ghee",
-      "count": 13
-    },
-    {
       "category": "Masalas",
       "count": 14
     },
@@ -10043,7 +9395,7 @@
     },
     {
       "category": "Electronics and Appliances",
-      "count": 15
+      "count": 16
     },
     {
       "category": "Toys and Stationery",
@@ -10078,7 +9430,66 @@
       "count": 17
     }
   ],
-  "categoriesWithoutSubcategories": [],
-  "emptyCategoryDiagnostics": [],
+  "categoriesWithoutSubcategories": [
+    "Meat and Seafood",
+    "Atta, Rice and Dal",
+    "Oils and Ghee"
+  ],
+  "emptyCategoryDiagnostics": [
+    {
+      "category": "Meat and Seafood",
+      "taxonomyType": "Speciality taxonomy 1",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Atta, Rice and Dal",
+      "taxonomyType": "taxonomy 5",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Oils and Ghee",
+      "taxonomyType": "taxonomy 5",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    }
+  ],
   "failures": []
 }
