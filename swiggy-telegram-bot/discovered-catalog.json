@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T23:44:34.105Z",
+  "updatedAt": "2026-12-18T23:48:40.143Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
     "attemptedCategories": 35,
     "successfulCategories": 35,
-    "categoriesWithSubcategories": 32,
-    "categoriesWithoutSubcategories": 3,
+    "categoriesWithSubcategories": 31,
+    "categoriesWithoutSubcategories": 4,
     "failedCategories": 0,
     "discoveredCategories": 35,
-    "discoveredSubcategories": 442,
+    "discoveredSubcategories": 436,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -158,318 +158,264 @@
   ],
   "subcategories": [
     {
-      "category": "Fresh Vegetables",
-      "name": "Fresh Vegetables",
-      "id": "6822eeeded32000001e25aa2",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Atta",
+      "id": "6903b01ed2c61b000112ba2c",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Fresh Vegetables",
-      "name": "Leafy and Seasonings",
-      "id": "6822eeeded32000001e25aa3",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Rice",
+      "id": "6903b01ed2c61b000112ba2d",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Fresh Vegetables",
-      "name": "Exotic Vegetables",
-      "id": "6822eeeded32000001e25aa4",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Great Saving packs",
+      "id": "6afd485de3eeaf000184ebbd",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Fresh Vegetables",
-      "name": "Certified Organics",
-      "id": "6822eeeded32000001e25aa8",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Toor, Moong and Urad",
+      "id": "6903b01ed2c61b000112ba31",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Fresh Vegetables",
-      "name": "Premium Produce",
-      "id": "6a950ffd114a1800015f6042",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "High Protein Atta",
+      "id": "6a105aa35f9ab700014de9e2",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Fresh Vegetables",
-      "name": "Pooja & Festive",
-      "id": "6822eeeded32000001e25aa7",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Vegetables",
-      "name": "Frozen Vegetables",
-      "id": "68243edc0c0f930001b2188d",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Vegetables",
-      "name": "Bouquet & Plants",
-      "id": "6822eeeded32000001e25aaa",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Vegetables",
-      "name": "Cuts and sprouts",
-      "id": "6822eeeded32000001e25aa6",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Vegetables",
-      "name": "Fresh Fruits",
-      "id": "6822eeeded32000001e25aad",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Fresh Fruits",
-      "id": "6822eeeded32000001e25aaf",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Seasonal Fruits",
-      "id": "6822eeeded32000001e25ab0",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Premium Produce",
-      "id": "6a950ffd114a1800015f6043",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Exotic Fruits",
-      "id": "6822eeeded32000001e25ab1",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Cut Fruits and Juices",
-      "id": "6822eeeded32000001e25ab2",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Pooja & Festive",
-      "id": "6822eeeded32000001e25ab3",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Certified Organics",
-      "id": "6822eeeded32000001e25ab6",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Frozen Fruits",
-      "id": "68b689ee4dd82b0001d869d1",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Fresh Vegetables",
-      "id": "6822eeeded32000001e25ab8",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Bouquet & Plants",
-      "id": "6822eeeded32000001e25ab4",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Fresh Fruits",
-      "name": "Cuts and sprouts",
-      "id": "6822eeeded32000001e25aba",
-      "taxonomyType": "Speciality taxonomy 1",
-      "campaigns": [
-        "fresh"
-      ]
-    },
-    {
-      "category": "Dairy, Bread and Eggs",
+      "category": "Atta, Rice and Dal",
       "name": "Top Deals",
-      "id": "6966028b4f11730001f480a2",
-      "taxonomyType": "Speciality taxonomy 1",
+      "id": "6a225b6a3c3eb20001d0f54f",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Milk",
-      "id": "6822eeeded32000001e25abe",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Basmati Rice",
+      "id": "6903b01ed2c61b000112ba2b",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Bread and Buns",
-      "id": "6822eeeded32000001e25abd",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Besan, Sooji and Maida",
+      "id": "6903b01ed2c61b000112ba2e",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Paneer and Tofu",
-      "id": "6822eeeded32000001e25ac2",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Rajma, Chola and Others",
+      "id": "6903b01ed2c61b000112ba32",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Cheese",
-      "id": "6822eeeded32000001e25ac3",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Poha & Puffed Rice",
+      "id": "6903b01ed2c61b000112ba33",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Eggs",
-      "id": "6822eeeded32000001e25abf",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Premium Brands",
+      "id": "6903b01ed2c61b000112ba2f",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Curd and Yogurts",
-      "id": "6822eeeded32000001e25ac0",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Soya Chunk & Badi",
+      "id": "6903b01ed2c61b000112ba37",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Butter",
-      "id": "6822eeeded32000001e25ac4",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Other Flours",
+      "id": "6903b01ed2c61b000112ba36",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Batters and Chutneys",
-      "id": "6822eeeded32000001e25ac5",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Millets & Daliya",
+      "id": "6903b01ed2c61b000112ba35",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Lassi and Buttermilk",
-      "id": "6822eeeded32000001e25ac8",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Ready to Cook Flour Mix",
+      "id": "6903b01ed2c61b000112ba34",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Indian Breads",
-      "id": "6822eeeded32000001e25ac6",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Atta, Rice and Dal",
+      "name": "Premium Range",
+      "id": "6afd4c751b24cf0001a32790",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Cream and Condensed Milk",
-      "id": "6970b6e9b6373a00010b3a9e",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Oils and Ghee",
+      "name": "Sunflower & Other Oils",
+      "id": "69394956ed899c0001b1aed8",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Dairy Alternatives",
-      "id": "6822eeeded32000001e25ac7",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Oils and Ghee",
+      "name": "Mustard Oils",
+      "id": "69392fc99bd17b000135e3bd",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
       ]
     },
     {
-      "category": "Dairy, Bread and Eggs",
-      "name": "Milkshakes and More",
-      "id": "6822eeeded32000001e25ac9",
-      "taxonomyType": "Speciality taxonomy 1",
+      "category": "Oils and Ghee",
+      "name": "Great Saving packs",
+      "id": "6afd485de3eeaf000184ebbf",
+      "taxonomyType": "taxonomy 5",
       "campaigns": [
-        "fresh"
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Cold Pressed",
+      "id": "6a105aa35f9ab700014de9e4",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Ghee",
+      "id": "69392fc99bd17b000135e3bb",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Top Deals",
+      "id": "6a225b6a3c3eb20001d0f551",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Soyabean Oils",
+      "id": "69394956ed899c0001b1aed7",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Rice Bran Oils",
+      "id": "69394956ed899c0001b1aed6",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Sunflower Oils",
+      "id": "69394956ed899c0001b1aed9",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Blended Oils",
+      "id": "69392fc99bd17b000135e3b9",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Cold-pressed Oils",
+      "id": "69392fc99bd17b000135e3ba",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Olive Oils",
+      "id": "69394956ed899c0001b1aed4",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Oils and Ghee",
+      "name": "Premium Brands",
+      "id": "69394956ed899c0001b1aed5",
+      "taxonomyType": "taxonomy 5",
+      "campaigns": [
+        "grocery"
       ]
     },
     {
@@ -4234,324 +4180,268 @@
     }
   ],
   "campaigns": {
-    "fresh": [
-      {
-        "category": "Fresh Vegetables",
-        "name": "Fresh Vegetables",
-        "id": "6822eeeded32000001e25aa2",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Vegetables",
-        "name": "Leafy and Seasonings",
-        "id": "6822eeeded32000001e25aa3",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Vegetables",
-        "name": "Exotic Vegetables",
-        "id": "6822eeeded32000001e25aa4",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Vegetables",
-        "name": "Certified Organics",
-        "id": "6822eeeded32000001e25aa8",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Vegetables",
-        "name": "Premium Produce",
-        "id": "6a950ffd114a1800015f6042",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Vegetables",
-        "name": "Pooja & Festive",
-        "id": "6822eeeded32000001e25aa7",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Vegetables",
-        "name": "Frozen Vegetables",
-        "id": "68243edc0c0f930001b2188d",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Vegetables",
-        "name": "Bouquet & Plants",
-        "id": "6822eeeded32000001e25aaa",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Vegetables",
-        "name": "Cuts and sprouts",
-        "id": "6822eeeded32000001e25aa6",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Vegetables",
-        "name": "Fresh Fruits",
-        "id": "6822eeeded32000001e25aad",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Fresh Fruits",
-        "id": "6822eeeded32000001e25aaf",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Seasonal Fruits",
-        "id": "6822eeeded32000001e25ab0",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Premium Produce",
-        "id": "6a950ffd114a1800015f6043",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Exotic Fruits",
-        "id": "6822eeeded32000001e25ab1",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Cut Fruits and Juices",
-        "id": "6822eeeded32000001e25ab2",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Pooja & Festive",
-        "id": "6822eeeded32000001e25ab3",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Certified Organics",
-        "id": "6822eeeded32000001e25ab6",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Frozen Fruits",
-        "id": "68b689ee4dd82b0001d869d1",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Fresh Vegetables",
-        "id": "6822eeeded32000001e25ab8",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Bouquet & Plants",
-        "id": "6822eeeded32000001e25ab4",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Fresh Fruits",
-        "name": "Cuts and sprouts",
-        "id": "6822eeeded32000001e25aba",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Top Deals",
-        "id": "6966028b4f11730001f480a2",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Milk",
-        "id": "6822eeeded32000001e25abe",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Bread and Buns",
-        "id": "6822eeeded32000001e25abd",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Paneer and Tofu",
-        "id": "6822eeeded32000001e25ac2",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Cheese",
-        "id": "6822eeeded32000001e25ac3",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Eggs",
-        "id": "6822eeeded32000001e25abf",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Curd and Yogurts",
-        "id": "6822eeeded32000001e25ac0",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Butter",
-        "id": "6822eeeded32000001e25ac4",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Batters and Chutneys",
-        "id": "6822eeeded32000001e25ac5",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Lassi and Buttermilk",
-        "id": "6822eeeded32000001e25ac8",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Indian Breads",
-        "id": "6822eeeded32000001e25ac6",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Cream and Condensed Milk",
-        "id": "6970b6e9b6373a00010b3a9e",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Dairy Alternatives",
-        "id": "6822eeeded32000001e25ac7",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      },
-      {
-        "category": "Dairy, Bread and Eggs",
-        "name": "Milkshakes and More",
-        "id": "6822eeeded32000001e25ac9",
-        "taxonomyType": "Speciality taxonomy 1",
-        "campaigns": [
-          "fresh"
-        ]
-      }
-    ],
     "grocery": [
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Atta",
+        "id": "6903b01ed2c61b000112ba2c",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Rice",
+        "id": "6903b01ed2c61b000112ba2d",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Great Saving packs",
+        "id": "6afd485de3eeaf000184ebbd",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Toor, Moong and Urad",
+        "id": "6903b01ed2c61b000112ba31",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "High Protein Atta",
+        "id": "6a105aa35f9ab700014de9e2",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Top Deals",
+        "id": "6a225b6a3c3eb20001d0f54f",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Basmati Rice",
+        "id": "6903b01ed2c61b000112ba2b",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Besan, Sooji and Maida",
+        "id": "6903b01ed2c61b000112ba2e",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Rajma, Chola and Others",
+        "id": "6903b01ed2c61b000112ba32",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Poha & Puffed Rice",
+        "id": "6903b01ed2c61b000112ba33",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Premium Brands",
+        "id": "6903b01ed2c61b000112ba2f",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Soya Chunk & Badi",
+        "id": "6903b01ed2c61b000112ba37",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Other Flours",
+        "id": "6903b01ed2c61b000112ba36",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Millets & Daliya",
+        "id": "6903b01ed2c61b000112ba35",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Ready to Cook Flour Mix",
+        "id": "6903b01ed2c61b000112ba34",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Atta, Rice and Dal",
+        "name": "Premium Range",
+        "id": "6afd4c751b24cf0001a32790",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Sunflower & Other Oils",
+        "id": "69394956ed899c0001b1aed8",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Mustard Oils",
+        "id": "69392fc99bd17b000135e3bd",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Great Saving packs",
+        "id": "6afd485de3eeaf000184ebbf",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Cold Pressed",
+        "id": "6a105aa35f9ab700014de9e4",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Ghee",
+        "id": "69392fc99bd17b000135e3bb",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Top Deals",
+        "id": "6a225b6a3c3eb20001d0f551",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Soyabean Oils",
+        "id": "69394956ed899c0001b1aed7",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Rice Bran Oils",
+        "id": "69394956ed899c0001b1aed6",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Sunflower Oils",
+        "id": "69394956ed899c0001b1aed9",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Blended Oils",
+        "id": "69392fc99bd17b000135e3b9",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Cold-pressed Oils",
+        "id": "69392fc99bd17b000135e3ba",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Olive Oils",
+        "id": "69394956ed899c0001b1aed4",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Oils and Ghee",
+        "name": "Premium Brands",
+        "id": "69394956ed899c0001b1aed5",
+        "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
       {
         "category": "Masalas",
         "name": "Powdered Spices",
@@ -9302,16 +9192,12 @@
   },
   "categoriesWithSubcategories": [
     {
-      "category": "Fresh Vegetables",
-      "count": 10
+      "category": "Atta, Rice and Dal",
+      "count": 16
     },
     {
-      "category": "Fresh Fruits",
-      "count": 11
-    },
-    {
-      "category": "Dairy, Bread and Eggs",
-      "count": 14
+      "category": "Oils and Ghee",
+      "count": 13
     },
     {
       "category": "Masalas",
@@ -9431,13 +9317,14 @@
     }
   ],
   "categoriesWithoutSubcategories": [
-    "Meat and Seafood",
-    "Atta, Rice and Dal",
-    "Oils and Ghee"
+    "Fresh Vegetables",
+    "Fresh Fruits",
+    "Dairy, Bread and Eggs",
+    "Meat and Seafood"
   ],
   "emptyCategoryDiagnostics": [
     {
-      "category": "Meat and Seafood",
+      "category": "Fresh Vegetables",
       "taxonomyType": "Speciality taxonomy 1",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
@@ -9455,8 +9342,8 @@
       }
     },
     {
-      "category": "Atta, Rice and Dal",
-      "taxonomyType": "taxonomy 5",
+      "category": "Fresh Fruits",
+      "taxonomyType": "Speciality taxonomy 1",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
       "responseType": "object",
@@ -9473,8 +9360,26 @@
       }
     },
     {
-      "category": "Oils and Ghee",
-      "taxonomyType": "taxonomy 5",
+      "category": "Dairy, Bread and Eggs",
+      "taxonomyType": "Speciality taxonomy 1",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "responseType": "object",
+      "responseShape": {
+        "topLevelKeys": [
+          "stack",
+          "statusCode"
+        ],
+        "arrays": []
+      },
+      "dataShape": {
+        "topLevelKeys": [],
+        "arrays": []
+      }
+    },
+    {
+      "category": "Meat and Seafood",
+      "taxonomyType": "Speciality taxonomy 1",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
       "responseType": "object",
