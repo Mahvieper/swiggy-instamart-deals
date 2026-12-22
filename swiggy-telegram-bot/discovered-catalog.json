@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T23:45:29.812Z",
+  "updatedAt": "2026-12-22T02:17:15.186Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
-    "attemptedCategories": 32,
-    "successfulCategories": 32,
-    "categoriesWithSubcategories": 28,
-    "categoriesWithoutSubcategories": 4,
+    "attemptedCategories": 35,
+    "successfulCategories": 35,
+    "categoriesWithSubcategories": 35,
+    "categoriesWithoutSubcategories": 0,
     "failedCategories": 0,
-    "discoveredCategories": 32,
-    "discoveredSubcategories": 394,
+    "discoveredCategories": 35,
+    "discoveredSubcategories": 477,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -142,9 +142,408 @@
     {
       "name": "Sexual Wellness",
       "taxonomyType": "taxonomy 14"
+    },
+    {
+      "name": "Puja Store",
+      "taxonomyType": "IM Meatsy"
+    },
+    {
+      "name": "Pet Supplies",
+      "taxonomyType": "IM Meatsy"
+    },
+    {
+      "name": "Sports and Fitness",
+      "taxonomyType": "IM Meatsy"
     }
   ],
   "subcategories": [
+    {
+      "category": "Fresh Vegetables",
+      "name": "Fresh Vegetables",
+      "id": "6822eeeded32000001e25aa2",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Leafy and Seasonings",
+      "id": "6822eeeded32000001e25aa3",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Exotic Vegetables",
+      "id": "6822eeeded32000001e25aa4",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Certified Organics",
+      "id": "6822eeeded32000001e25aa8",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Bouquet & Plants",
+      "id": "6822eeeded32000001e25aaa",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Premium Produce",
+      "id": "6a950ffd114a1800015f6042",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Pooja & Festive",
+      "id": "6822eeeded32000001e25aa7",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Frozen Vegetables",
+      "id": "68243edc0c0f930001b2188d",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Cuts and sprouts",
+      "id": "6822eeeded32000001e25aa6",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Vegetables",
+      "name": "Fresh Fruits",
+      "id": "6822eeeded32000001e25aad",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Fresh Fruits",
+      "id": "6822eeeded32000001e25aaf",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Seasonal Fruits",
+      "id": "6822eeeded32000001e25ab0",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Premium Produce",
+      "id": "6a950ffd114a1800015f6043",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Exotic Fruits",
+      "id": "6822eeeded32000001e25ab1",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Cut Fruits and Juices",
+      "id": "6822eeeded32000001e25ab2",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Pooja & Festive",
+      "id": "6822eeeded32000001e25ab3",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Certified Organics",
+      "id": "6822eeeded32000001e25ab6",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Frozen Fruits",
+      "id": "68b689ee4dd82b0001d869d1",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Fresh Vegetables",
+      "id": "6822eeeded32000001e25ab8",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Bouquet & Plants",
+      "id": "6822eeeded32000001e25ab4",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Fresh Fruits",
+      "name": "Cuts and sprouts",
+      "id": "6822eeeded32000001e25aba",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Top Deals",
+      "id": "6966028b4f11730001f480a2",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Milk",
+      "id": "6822eeeded32000001e25abe",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Bread and Buns",
+      "id": "6822eeeded32000001e25abd",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Paneer and Tofu",
+      "id": "6822eeeded32000001e25ac2",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Cheese",
+      "id": "6822eeeded32000001e25ac3",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Eggs",
+      "id": "6822eeeded32000001e25abf",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Curd and Yogurts",
+      "id": "6822eeeded32000001e25ac0",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Butter",
+      "id": "6822eeeded32000001e25ac4",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Batters and Chutneys",
+      "id": "6822eeeded32000001e25ac5",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Lassi and Buttermilk",
+      "id": "6822eeeded32000001e25ac8",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Indian Breads",
+      "id": "6822eeeded32000001e25ac6",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Cream and Condensed Milk",
+      "id": "6970b6e9b6373a00010b3a9e",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Dairy Alternatives",
+      "id": "6822eeeded32000001e25ac7",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "name": "Milkshakes and More",
+      "id": "6822eeeded32000001e25ac9",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Meat and Seafood",
+      "name": "Fresh Chicken",
+      "id": "6822eeeded32000001e25b3d",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Meat and Seafood",
+      "name": "Fresh Seafood",
+      "id": "6822eeeded32000001e25b3e",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Meat and Seafood",
+      "name": "Fresh Mutton",
+      "id": "6822eeeded32000001e25b3f",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Meat and Seafood",
+      "name": "Ready to Cook",
+      "id": "692951068ff2590001fe7c7a",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Meat and Seafood",
+      "name": "Eggs",
+      "id": "6822eeeded32000001e25b44",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Meat and Seafood",
+      "name": "Meat Combos",
+      "id": "6948edde195bc000019a3b03",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Meat and Seafood",
+      "name": "Frozen Food",
+      "id": "6822eeeded32000001e25b42",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
+    {
+      "category": "Meat and Seafood",
+      "name": "Plant Based Meat",
+      "id": "6822eeeded32000001e25b49",
+      "taxonomyType": "Speciality taxonomy 1",
+      "campaigns": [
+        "fresh"
+      ]
+    },
     {
       "category": "Atta, Rice and Dal",
       "name": "Atta",
@@ -165,7 +564,7 @@
     },
     {
       "category": "Atta, Rice and Dal",
-      "name": "Great Saving packs",
+      "name": "Savings Pack",
       "id": "6afd485de3eeaf000184ebbd",
       "taxonomyType": "taxonomy 5",
       "campaigns": [
@@ -176,15 +575,6 @@
       "category": "Atta, Rice and Dal",
       "name": "Toor, Moong and Urad",
       "id": "6903b01ed2c61b000112ba31",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
-      "category": "Atta, Rice and Dal",
-      "name": "High Protein Atta",
-      "id": "6a105aa35f9ab700014de9e2",
       "taxonomyType": "taxonomy 5",
       "campaigns": [
         "grocery"
@@ -281,15 +671,6 @@
       ]
     },
     {
-      "category": "Atta, Rice and Dal",
-      "name": "Premium Range",
-      "id": "6afd4c751b24cf0001a32790",
-      "taxonomyType": "taxonomy 5",
-      "campaigns": [
-        "grocery"
-      ]
-    },
-    {
       "category": "Oils and Ghee",
       "name": "Sunflower & Other Oils",
       "id": "69394956ed899c0001b1aed8",
@@ -309,7 +690,7 @@
     },
     {
       "category": "Oils and Ghee",
-      "name": "Great Saving packs",
+      "name": "Savings Pack",
       "id": "6afd485de3eeaf000184ebbf",
       "taxonomyType": "taxonomy 5",
       "campaigns": [
@@ -426,7 +807,7 @@
     },
     {
       "category": "Masalas",
-      "name": "Great Saving packs",
+      "name": "Savings Pack",
       "id": "6afd485de3eeaf000184ebbe",
       "taxonomyType": "taxonomy 5",
       "campaigns": [
@@ -1697,15 +2078,6 @@
       "category": "Cold Drinks and Juices",
       "name": "Non Alcoholic Beverages",
       "id": "6903b0c295d8230001064c7b",
-      "taxonomyType": "taxonomy 10",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Cold Drinks and Juices",
-      "name": "Chilled",
-      "id": "692eadd0910d9f000100c2c0",
       "taxonomyType": "taxonomy 10",
       "campaigns": [
         "beverages"
@@ -3788,9 +4160,785 @@
       "campaigns": [
         "clearance"
       ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Idols & Books",
+      "id": "6903b179fe6d7500013a0d1f",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Diya & Baati",
+      "id": "6903b179fe6d7500013a0d20",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Agarbatti & Stand",
+      "id": "6903b179fe6d7500013a0d21",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Dhoop",
+      "id": "6903b179fe6d7500013a0d22",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Hawan Needs",
+      "id": "6903b179fe6d7500013a0d23",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Tika, Thread & Mala",
+      "id": "6903b179fe6d7500013a0d24",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Kalash & Gangajal",
+      "id": "6903b179fe6d7500013a0d25",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Camphor & Matchbox",
+      "id": "6903b179fe6d7500013a0d26",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Sambrani Cups",
+      "id": "6903b179fe6d7500013a0d27",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Flowers & Betel Leaves",
+      "id": "6903b179fe6d7500013a0d28",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Ghee & Oil",
+      "id": "6903b179fe6d7500013a0d29",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "grocery"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Puja Thali",
+      "id": "6903b179fe6d7500013a0d2a",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Puja Cloth",
+      "id": "6903b179fe6d7500013a0d2b",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Mandir Decor",
+      "id": "6903b179fe6d7500013a0d2c",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Fresh Fruits",
+      "id": "6903b179fe6d7500013a0d2e",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Dry Fruits",
+      "id": "6903b179fe6d7500013a0d2f",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Puja Store",
+      "name": "Sweets",
+      "id": "6903b179fe6d7500013a0d30",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Top deals",
+      "id": "6b1a770df28c450001730efb",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Cat Food",
+      "id": "6903b179fe6d7500013a0d82",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Dog Food",
+      "id": "6903b179fe6d7500013a0d83",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Pet Treats",
+      "id": "6903b179fe6d7500013a0d84",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Cat Litter",
+      "id": "6903b179fe6d7500013a0d85",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Premium range",
+      "id": "6ac8db6daa276200012dadb9",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Pet Accessories & Toys",
+      "id": "6903b179fe6d7500013a0d87",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Pet Grooming and Supplements",
+      "id": "6903b179fe6d7500013a0d88",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Pet Supplies",
+      "name": "Newly Added",
+      "id": "6903b179fe6d7500013a0d86",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Pro-Grade Badminton",
+      "id": "6a181a584ad6960001549a5a",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "5 MM Yoga Mat",
+      "id": "6a181a584ad6960001549a5b",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Badminton, Squash, Lawn Tennis & Table Tennis",
+      "id": "6903b179fe6d7500013a0d8a",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Exclusive Top Brands",
+      "id": "6a181a584ad6960001549a5d",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Cricket",
+      "id": "6903b179fe6d7500013a0d8b",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Basketball, Football & Volleyball",
+      "id": "6903b179fe6d7500013a0d8c",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Gym Accessories",
+      "id": "6903b179fe6d7500013a0d8d",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Gym & Sports Supports",
+      "id": "6903b179fe6d7500013a0d8e",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Yoga & Meditation",
+      "id": "6903b179fe6d7500013a0d90",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Newly Added",
+      "id": "6903b179fe6d7500013a0d8f",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Pain and Wound Management",
+      "id": "6903b179fe6d7500013a0d92",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Outdoor Kids Toys",
+      "id": "6903b179fe6d7500013a0d93",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Outdoor Plastic Toys",
+      "id": "6903b179fe6d7500013a0d94",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Chess, Carrom, Darts",
+      "id": "6903b179fe6d7500013a0d95",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Cycling, Skating & Others",
+      "id": "6903b179fe6d7500013a0d96",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Table Tennis",
+      "id": "6903b179fe6d7500013a0d97",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
+    },
+    {
+      "category": "Sports and Fitness",
+      "name": "Pickle Ball",
+      "id": "6903b179fe6d7500013a0d98",
+      "taxonomyType": "IM Meatsy",
+      "campaigns": [
+        "discovered"
+      ]
     }
   ],
   "campaigns": {
+    "fresh": [
+      {
+        "category": "Fresh Vegetables",
+        "name": "Fresh Vegetables",
+        "id": "6822eeeded32000001e25aa2",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Leafy and Seasonings",
+        "id": "6822eeeded32000001e25aa3",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Exotic Vegetables",
+        "id": "6822eeeded32000001e25aa4",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Certified Organics",
+        "id": "6822eeeded32000001e25aa8",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Bouquet & Plants",
+        "id": "6822eeeded32000001e25aaa",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Premium Produce",
+        "id": "6a950ffd114a1800015f6042",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Pooja & Festive",
+        "id": "6822eeeded32000001e25aa7",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Frozen Vegetables",
+        "id": "68243edc0c0f930001b2188d",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Cuts and sprouts",
+        "id": "6822eeeded32000001e25aa6",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Vegetables",
+        "name": "Fresh Fruits",
+        "id": "6822eeeded32000001e25aad",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Fresh Fruits",
+        "id": "6822eeeded32000001e25aaf",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Seasonal Fruits",
+        "id": "6822eeeded32000001e25ab0",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Premium Produce",
+        "id": "6a950ffd114a1800015f6043",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Exotic Fruits",
+        "id": "6822eeeded32000001e25ab1",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Cut Fruits and Juices",
+        "id": "6822eeeded32000001e25ab2",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Pooja & Festive",
+        "id": "6822eeeded32000001e25ab3",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Certified Organics",
+        "id": "6822eeeded32000001e25ab6",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Frozen Fruits",
+        "id": "68b689ee4dd82b0001d869d1",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Fresh Vegetables",
+        "id": "6822eeeded32000001e25ab8",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Bouquet & Plants",
+        "id": "6822eeeded32000001e25ab4",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Fresh Fruits",
+        "name": "Cuts and sprouts",
+        "id": "6822eeeded32000001e25aba",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Top Deals",
+        "id": "6966028b4f11730001f480a2",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Milk",
+        "id": "6822eeeded32000001e25abe",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Bread and Buns",
+        "id": "6822eeeded32000001e25abd",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Paneer and Tofu",
+        "id": "6822eeeded32000001e25ac2",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Cheese",
+        "id": "6822eeeded32000001e25ac3",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Eggs",
+        "id": "6822eeeded32000001e25abf",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Curd and Yogurts",
+        "id": "6822eeeded32000001e25ac0",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Butter",
+        "id": "6822eeeded32000001e25ac4",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Batters and Chutneys",
+        "id": "6822eeeded32000001e25ac5",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Lassi and Buttermilk",
+        "id": "6822eeeded32000001e25ac8",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Indian Breads",
+        "id": "6822eeeded32000001e25ac6",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Cream and Condensed Milk",
+        "id": "6970b6e9b6373a00010b3a9e",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Dairy Alternatives",
+        "id": "6822eeeded32000001e25ac7",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Dairy, Bread and Eggs",
+        "name": "Milkshakes and More",
+        "id": "6822eeeded32000001e25ac9",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Meat and Seafood",
+        "name": "Fresh Chicken",
+        "id": "6822eeeded32000001e25b3d",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Meat and Seafood",
+        "name": "Fresh Seafood",
+        "id": "6822eeeded32000001e25b3e",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Meat and Seafood",
+        "name": "Fresh Mutton",
+        "id": "6822eeeded32000001e25b3f",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Meat and Seafood",
+        "name": "Ready to Cook",
+        "id": "692951068ff2590001fe7c7a",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Meat and Seafood",
+        "name": "Eggs",
+        "id": "6822eeeded32000001e25b44",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Meat and Seafood",
+        "name": "Meat Combos",
+        "id": "6948edde195bc000019a3b03",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Meat and Seafood",
+        "name": "Frozen Food",
+        "id": "6822eeeded32000001e25b42",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      },
+      {
+        "category": "Meat and Seafood",
+        "name": "Plant Based Meat",
+        "id": "6822eeeded32000001e25b49",
+        "taxonomyType": "Speciality taxonomy 1",
+        "campaigns": [
+          "fresh"
+        ]
+      }
+    ],
     "grocery": [
       {
         "category": "Atta, Rice and Dal",
@@ -3812,7 +4960,7 @@
       },
       {
         "category": "Atta, Rice and Dal",
-        "name": "Great Saving packs",
+        "name": "Savings Pack",
         "id": "6afd485de3eeaf000184ebbd",
         "taxonomyType": "taxonomy 5",
         "campaigns": [
@@ -3823,15 +4971,6 @@
         "category": "Atta, Rice and Dal",
         "name": "Toor, Moong and Urad",
         "id": "6903b01ed2c61b000112ba31",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
-        "category": "Atta, Rice and Dal",
-        "name": "High Protein Atta",
-        "id": "6a105aa35f9ab700014de9e2",
         "taxonomyType": "taxonomy 5",
         "campaigns": [
           "grocery"
@@ -3928,15 +5067,6 @@
         ]
       },
       {
-        "category": "Atta, Rice and Dal",
-        "name": "Premium Range",
-        "id": "6afd4c751b24cf0001a32790",
-        "taxonomyType": "taxonomy 5",
-        "campaigns": [
-          "grocery"
-        ]
-      },
-      {
         "category": "Oils and Ghee",
         "name": "Sunflower & Other Oils",
         "id": "69394956ed899c0001b1aed8",
@@ -3956,7 +5086,7 @@
       },
       {
         "category": "Oils and Ghee",
-        "name": "Great Saving packs",
+        "name": "Savings Pack",
         "id": "6afd485de3eeaf000184ebbf",
         "taxonomyType": "taxonomy 5",
         "campaigns": [
@@ -4073,7 +5203,7 @@
       },
       {
         "category": "Masalas",
-        "name": "Great Saving packs",
+        "name": "Savings Pack",
         "id": "6afd485de3eeaf000184ebbe",
         "taxonomyType": "taxonomy 5",
         "campaigns": [
@@ -4328,6 +5458,15 @@
         "name": "Crazy Deals",
         "id": "69492faa195bc000019a3b09",
         "taxonomyType": "taxonomy 5",
+        "campaigns": [
+          "grocery"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Ghee & Oil",
+        "id": "6903b179fe6d7500013a0d29",
+        "taxonomyType": "IM Meatsy",
         "campaigns": [
           "grocery"
         ]
@@ -5350,15 +6489,6 @@
         "category": "Cold Drinks and Juices",
         "name": "Non Alcoholic Beverages",
         "id": "6903b0c295d8230001064c7b",
-        "taxonomyType": "taxonomy 10",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Cold Drinks and Juices",
-        "name": "Chilled",
-        "id": "692eadd0910d9f000100c2c0",
         "taxonomyType": "taxonomy 10",
         "campaigns": [
           "beverages"
@@ -8430,12 +9560,408 @@
           "household"
         ]
       }
+    ],
+    "discovered": [
+      {
+        "category": "Puja Store",
+        "name": "Idols & Books",
+        "id": "6903b179fe6d7500013a0d1f",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Diya & Baati",
+        "id": "6903b179fe6d7500013a0d20",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Agarbatti & Stand",
+        "id": "6903b179fe6d7500013a0d21",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Dhoop",
+        "id": "6903b179fe6d7500013a0d22",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Hawan Needs",
+        "id": "6903b179fe6d7500013a0d23",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Tika, Thread & Mala",
+        "id": "6903b179fe6d7500013a0d24",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Kalash & Gangajal",
+        "id": "6903b179fe6d7500013a0d25",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Camphor & Matchbox",
+        "id": "6903b179fe6d7500013a0d26",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Sambrani Cups",
+        "id": "6903b179fe6d7500013a0d27",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Flowers & Betel Leaves",
+        "id": "6903b179fe6d7500013a0d28",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Puja Thali",
+        "id": "6903b179fe6d7500013a0d2a",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Puja Cloth",
+        "id": "6903b179fe6d7500013a0d2b",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Mandir Decor",
+        "id": "6903b179fe6d7500013a0d2c",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Fresh Fruits",
+        "id": "6903b179fe6d7500013a0d2e",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Dry Fruits",
+        "id": "6903b179fe6d7500013a0d2f",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Puja Store",
+        "name": "Sweets",
+        "id": "6903b179fe6d7500013a0d30",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Top deals",
+        "id": "6b1a770df28c450001730efb",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Cat Food",
+        "id": "6903b179fe6d7500013a0d82",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Dog Food",
+        "id": "6903b179fe6d7500013a0d83",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Pet Treats",
+        "id": "6903b179fe6d7500013a0d84",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Cat Litter",
+        "id": "6903b179fe6d7500013a0d85",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Premium range",
+        "id": "6ac8db6daa276200012dadb9",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Pet Accessories & Toys",
+        "id": "6903b179fe6d7500013a0d87",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Pet Grooming and Supplements",
+        "id": "6903b179fe6d7500013a0d88",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Pet Supplies",
+        "name": "Newly Added",
+        "id": "6903b179fe6d7500013a0d86",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Pro-Grade Badminton",
+        "id": "6a181a584ad6960001549a5a",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "5 MM Yoga Mat",
+        "id": "6a181a584ad6960001549a5b",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Badminton, Squash, Lawn Tennis & Table Tennis",
+        "id": "6903b179fe6d7500013a0d8a",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Exclusive Top Brands",
+        "id": "6a181a584ad6960001549a5d",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Cricket",
+        "id": "6903b179fe6d7500013a0d8b",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Basketball, Football & Volleyball",
+        "id": "6903b179fe6d7500013a0d8c",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Gym Accessories",
+        "id": "6903b179fe6d7500013a0d8d",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Gym & Sports Supports",
+        "id": "6903b179fe6d7500013a0d8e",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Yoga & Meditation",
+        "id": "6903b179fe6d7500013a0d90",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Newly Added",
+        "id": "6903b179fe6d7500013a0d8f",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Pain and Wound Management",
+        "id": "6903b179fe6d7500013a0d92",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Outdoor Kids Toys",
+        "id": "6903b179fe6d7500013a0d93",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Outdoor Plastic Toys",
+        "id": "6903b179fe6d7500013a0d94",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Chess, Carrom, Darts",
+        "id": "6903b179fe6d7500013a0d95",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Cycling, Skating & Others",
+        "id": "6903b179fe6d7500013a0d96",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Table Tennis",
+        "id": "6903b179fe6d7500013a0d97",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      },
+      {
+        "category": "Sports and Fitness",
+        "name": "Pickle Ball",
+        "id": "6903b179fe6d7500013a0d98",
+        "taxonomyType": "IM Meatsy",
+        "campaigns": [
+          "discovered"
+        ]
+      }
     ]
   },
   "categoriesWithSubcategories": [
     {
+      "category": "Fresh Vegetables",
+      "count": 10
+    },
+    {
+      "category": "Fresh Fruits",
+      "count": 11
+    },
+    {
+      "category": "Dairy, Bread and Eggs",
+      "count": 14
+    },
+    {
+      "category": "Meat and Seafood",
+      "count": 8
+    },
+    {
       "category": "Atta, Rice and Dal",
-      "count": 16
+      "count": 14
     },
     {
       "category": "Oils and Ghee",
@@ -8483,7 +10009,7 @@
     },
     {
       "category": "Cold Drinks and Juices",
-      "count": 19
+      "count": 18
     },
     {
       "category": "Tea, Coffee and Milk drinks",
@@ -8544,87 +10070,21 @@
     {
       "category": "Sexual Wellness",
       "count": 5
+    },
+    {
+      "category": "Puja Store",
+      "count": 17
+    },
+    {
+      "category": "Pet Supplies",
+      "count": 9
+    },
+    {
+      "category": "Sports and Fitness",
+      "count": 17
     }
   ],
-  "categoriesWithoutSubcategories": [
-    "Fresh Vegetables",
-    "Fresh Fruits",
-    "Dairy, Bread and Eggs",
-    "Meat and Seafood"
-  ],
-  "emptyCategoryDiagnostics": [
-    {
-      "category": "Fresh Vegetables",
-      "taxonomyType": "Speciality taxonomy 1",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Fresh Fruits",
-      "taxonomyType": "Speciality taxonomy 1",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Dairy, Bread and Eggs",
-      "taxonomyType": "Speciality taxonomy 1",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    },
-    {
-      "category": "Meat and Seafood",
-      "taxonomyType": "Speciality taxonomy 1",
-      "httpStatus": 200,
-      "contentType": "application/json; charset=utf-8",
-      "responseType": "object",
-      "responseShape": {
-        "topLevelKeys": [
-          "stack",
-          "statusCode"
-        ],
-        "arrays": []
-      },
-      "dataShape": {
-        "topLevelKeys": [],
-        "arrays": []
-      }
-    }
-  ],
+  "categoriesWithoutSubcategories": [],
+  "emptyCategoryDiagnostics": [],
   "failures": []
 }
