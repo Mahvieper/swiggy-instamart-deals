@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T00:36:23.400Z",
+  "updatedAt": "2026-12-25T00:29:25.868Z",
   "storeId": "1400978",
   "source": "Instamart category-listing/v2 navigationTabs",
   "stats": {
@@ -10,7 +10,7 @@
     "categoriesWithoutSubcategories": 0,
     "failedCategories": 0,
     "discoveredCategories": 35,
-    "discoveredSubcategories": 477,
+    "discoveredSubcategories": 476,
     "configuredSubcategories": 446,
     "usedFallback": false
   },
@@ -2411,15 +2411,6 @@
       "category": "Health and Pharma",
       "name": "Protein & Sports Nutrition",
       "id": "6a574e8421b41f0001ef459a",
-      "taxonomyType": "taxonomy 14",
-      "campaigns": [
-        "beverages"
-      ]
-    },
-    {
-      "category": "Health and Pharma",
-      "name": "Infections & First Aid",
-      "id": "6903b10bd2c61b000112badc",
       "taxonomyType": "taxonomy 14",
       "campaigns": [
         "beverages"
@@ -6829,15 +6820,6 @@
       },
       {
         "category": "Health and Pharma",
-        "name": "Infections & First Aid",
-        "id": "6903b10bd2c61b000112badc",
-        "taxonomyType": "taxonomy 14",
-        "campaigns": [
-          "beverages"
-        ]
-      },
-      {
-        "category": "Health and Pharma",
         "name": "Gummies",
         "id": "6a57570521b41f0001ef459e",
         "taxonomyType": "taxonomy 14",
@@ -10021,7 +10003,7 @@
     },
     {
       "category": "Health and Pharma",
-      "count": 12
+      "count": 11
     },
     {
       "category": "Bath and Body",
